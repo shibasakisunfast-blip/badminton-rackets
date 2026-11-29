@@ -1835,6 +1835,49 @@
     ]
   },
   {
+    "id": "yonex-astrox-00",
+    "features": [
+      {
+        "id": "isometric",
+        "note": "公式スペック表にテクノロジーの明記はないが、ヨネックス現行ラケット共通のフレーム形状として登録した。その他のテクノロジーは未確認のため未登録。"
+      }
+    ],
+    "brand": "Yonex",
+    "series": "Astrox",
+    "model": "Astrox 00",
+    "short_label": "AX00",
+    "product_code": "AX-00",
+    "product_code_note": "カラーはホワイト/レッド。2026年12月下旬発売予定のエントリーモデルで、ヨネックス公式オンラインショップでは「新製品2026年12月下旬発売」と案内されている。中国製。日本バドミントン協会検定合格品。2020年発売の同名モデル(型番AX00、2F・平均68g、日本製、定価23,100円)とは型番表記・規格・価格帯が異なる別モデル。",
+    "release_year": "2026",
+    "head_balance": "Head Heavy",
+    "flex": "Flexible",
+    "shaft_material": "カーボン",
+    "frame_material": "カーボン",
+    "string_tension_lbs": "17-22 lbs",
+    "price_jpy_approx": 13200,
+    "balance_note": "バランスは、ヨネックスからの案内として小売店が伝えるシリーズコンセプト(アストロクス=ヘッドヘビー)に基づきHead Heavyに分類した。3機種共通のデザインコンセプトでは、フェイス内のプリント位置(上側)でもヘッドヘビーを表現している。バランスポイント(mm)・全長・グリップサイズ・シャフトの硬さは、公式オンラインショップのスペック表を含む現時点の情報源に記載がなく未登録。重量83gはヨネックスの重量規格(4U=平均83g)に基づく推定。Flexは公式表記がないため、初級者向けエントリーモデルとしての位置づけと推奨張力17-22lbsの低さから「Flexible」と推定分類した。正式なスペック表が公開され次第追記する。",
+    "variants": [
+      {
+        "weight_class": "4U",
+        "weight_g": 83,
+        "weight_confidence": "estimated",
+        "grip_size": null,
+        "shaft_diameter_mm": null,
+        "grip_length_mm": null,
+        "overall_length_mm": null,
+        "balance_point_mm": null,
+        "balance_confidence": "unknown",
+        "balance_specific_to_class": false
+      }
+    ],
+    "review_summary_ja": "アストロクス00は、2026年12月下旬発売予定のヨネックスのエントリーモデル3機種(アークセイバー0・アストロクス00・ナノフレア000)の1つで、アストロクスシリーズのヘッドヘビーコンセプトを受け継ぐ初級者向けモデル。公式オンラインショップのレベル表では男女とも初級に◎が付けられている。定価13,200円(税込)、4U、推奨張力17-22lbs、フレーム・シャフトともカーボン、中国製。共通デザインコンセプトで3機種同時発売され、フェイス内のプリント位置でバランス特性を表現するデザインが採用されている(アストロクスは上側)。発売前のため第三者によるレビューはまだない。2020年発売の同名モデル(2F・日本製)とは別の新規エントリーモデルである。",
+    "sources": [
+      "https://yonexshop.jp/item/detail/1_1_AX-00_1/",
+      "https://www.yonex.co.jp/badminton/products/?category_m=RACQUETS",
+      "https://tatsumisports-info.com/new-entry-20/?noamp=mobile"
+    ]
+  },
+  {
     "id": "yonex-astrox-nextage",
     "features": [{ "id": "isometric" }, { "id": "nanomesh-neo" }, { "id": "rgs" }, { "id": "aero-box" }, { "id": "rexis" }, { "id": "torque-to-flight" }, { "id": "vdm" }],
     "brand": "Yonex",
@@ -1888,6 +1931,49 @@
       "https://www.sunfast.jp/shopdetail/000000034120/",
       "https://kakaku.com/item/S0000936072/",
       "https://kitaji107.com/tool/astrox-70/"
+    ]
+  },
+  {
+    "id": "yonex-arcsaber-0",
+    "features": [
+      {
+        "id": "isometric",
+        "note": "公式スペック表にテクノロジーの明記はないが、ヨネックス現行ラケット共通のフレーム形状として登録した。その他のテクノロジーは未確認のため未登録。"
+      }
+    ],
+    "brand": "Yonex",
+    "series": "Arcsaber",
+    "model": "Arcsaber 0",
+    "short_label": "ARC0",
+    "product_code": "ARC0",
+    "product_code_note": "カラーはホワイト/グリーン。2026年12月下旬発売予定のエントリーモデルで、ヨネックス公式オンラインショップでは「新製品2026年12月下旬発売」と案内されている。中国製。日本バドミントン協会検定合格品。海外では同名の「Arcsaber 0 Feel」が販売されているが、公表スペック(推奨張力など)が国内モデルと異なるため混同しないこと。",
+    "release_year": "2026",
+    "head_balance": "Even Balance",
+    "flex": "Flexible",
+    "shaft_material": "カーボン",
+    "frame_material": "カーボン",
+    "string_tension_lbs": "17-22 lbs",
+    "price_jpy_approx": 13200,
+    "balance_note": "バランスは、ヨネックスからの案内として小売店が伝えるシリーズコンセプト(アークセイバー=イーブンバランス)に基づきEven Balanceに分類した。3機種共通のデザインコンセプトでは、フェイス内のプリント位置(中央)でもイーブンバランスを表現している。バランスポイント(mm)・全長・グリップサイズ・シャフトの硬さは、公式オンラインショップのスペック表を含む現時点の情報源に記載がなく未登録。重量83gはヨネックスの重量規格(4U=平均83g)に基づく推定。Flexは公式表記がないため、初級者向けエントリーモデルとしての位置づけと推奨張力17-22lbsの低さから「Flexible」と推定分類した。正式なスペック表が公開され次第追記する。",
+    "variants": [
+      {
+        "weight_class": "4U",
+        "weight_g": 83,
+        "weight_confidence": "estimated",
+        "grip_size": null,
+        "shaft_diameter_mm": null,
+        "grip_length_mm": null,
+        "overall_length_mm": null,
+        "balance_point_mm": null,
+        "balance_confidence": "unknown",
+        "balance_specific_to_class": false
+      }
+    ],
+    "review_summary_ja": "アークセイバー0は、2026年12月下旬発売予定のヨネックスのエントリーモデル3機種(アークセイバー0・アストロクス00・ナノフレア000)の1つで、アークセイバーシリーズのイーブンバランスコンセプトを受け継ぐ初級者向けモデル。公式オンラインショップのレベル表では男女とも初級に◎が付けられている。定価13,200円(税込)、4U、推奨張力17-22lbs、フレーム・シャフトともカーボン、中国製。共通デザインコンセプトで3機種同時発売され、フェイス内のプリント位置でバランス特性を表現するデザインが採用されている(アークセイバーは中央)。発売前のため第三者によるレビューはまだない。",
+    "sources": [
+      "https://yonexshop.jp/item/detail/1_1_ARC0_1/",
+      "https://www.yonex.co.jp/badminton/products/?category_m=RACQUETS",
+      "https://tatsumisports-info.com/new-entry-20/?noamp=mobile"
     ]
   },
   {
@@ -2330,6 +2416,49 @@
       "https://yonexshop.jp/item/detail/1_1_NF-400_1/",
       "https://www.racket.co.jp/product/ynx-nf-400.html",
       "https://itomurablog.com/nanoflare-400-review/"
+    ]
+  },
+  {
+    "id": "yonex-nanoflare-000",
+    "features": [
+      {
+        "id": "isometric",
+        "note": "公式スペック表にテクノロジーの明記はないが、ヨネックス現行ラケット共通のフレーム形状として登録した。その他のテクノロジーは未確認のため未登録。"
+      }
+    ],
+    "brand": "Yonex",
+    "series": "Nanoflare",
+    "model": "Nanoflare 000",
+    "short_label": "NF000",
+    "product_code": "NF-000",
+    "product_code_note": "カラーはホワイト/ブルー。2026年12月下旬発売予定のエントリーモデルで、ヨネックス公式オンラインショップでは「新製品2026年12月下旬発売」と案内されている。中国製。日本バドミントン協会検定合格品。",
+    "release_year": "2026",
+    "head_balance": "Head Light",
+    "flex": "Flexible",
+    "shaft_material": "カーボン",
+    "frame_material": "カーボン+高弾性カーボン",
+    "string_tension_lbs": "17-22 lbs",
+    "price_jpy_approx": 13200,
+    "balance_note": "バランスは、ヨネックスからの案内として小売店が伝えるシリーズコンセプト(ナノフレア=ヘッドライト)に基づきHead Lightに分類した。3機種共通のデザインコンセプトでは、フェイス内のプリント位置(下側)でもヘッドライトを表現している。バランスポイント(mm)・全長・グリップサイズ・シャフトの硬さは、公式オンラインショップのスペック表を含む現時点の情報源に記載がなく未登録。重量83gはヨネックスの重量規格(4U=平均83g)に基づく推定。Flexは公式表記がないため、初級者向けエントリーモデルとしての位置づけと推奨張力17-22lbsの低さから「Flexible」と推定分類した。正式なスペック表が公開され次第追記する。",
+    "variants": [
+      {
+        "weight_class": "4U",
+        "weight_g": 83,
+        "weight_confidence": "estimated",
+        "grip_size": null,
+        "shaft_diameter_mm": null,
+        "grip_length_mm": null,
+        "overall_length_mm": null,
+        "balance_point_mm": null,
+        "balance_confidence": "unknown",
+        "balance_specific_to_class": false
+      }
+    ],
+    "review_summary_ja": "ナノフレア000は、2026年12月下旬発売予定のヨネックスのエントリーモデル3機種(アークセイバー0・アストロクス00・ナノフレア000)の1つで、ナノフレアシリーズのヘッドライトコンセプトを受け継ぐ初級者向けモデル。公式オンラインショップのレベル表では男女とも初級に◎が付けられている。定価13,200円(税込)、4U、推奨張力17-22lbs、中国製。3機種の中で唯一、フレームにカーボン+高弾性カーボンを使用し、弾き感を増した設計とされる。共通デザインコンセプトで3機種同時発売され、フェイス内のプリント位置でバランス特性を表現するデザインが採用されている(ナノフレアは下側)。発売前のため第三者によるレビューはまだない。",
+    "sources": [
+      "https://yonexshop.jp/item/detail/1_1_NF-000_1/",
+      "https://www.yonex.co.jp/badminton/products/?category_m=RACQUETS",
+      "https://tatsumisports-info.com/new-entry-20/?noamp=mobile"
     ]
   },
   {
