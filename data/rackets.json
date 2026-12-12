@@ -17,8 +17,8 @@
     "price_jpy_approx": 38500,
     "balance_note": "ヨネックス公式サイト(yonex.co.jp)の現行ラインナップ掲載ページで素材構成を確認・更新(2026年9月確認)。メーカー公式のmm値は非公開のため、バランスポイントは複数の独立採寸データ(300〜317mmの範囲でばらつきあり)の中間値310mmを全重量クラス共通の目安として採用。重量クラスごとのバランス差は公表されていない。",
     "variants": [
-      { "weight_class": "3U", "weight_g": 88, "weight_confidence": "measured", "balance_point_mm": 310, "balance_confidence": "estimated", "balance_specific_to_class": false },
-      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "measured", "balance_point_mm": 310, "balance_confidence": "estimated", "balance_specific_to_class": false }
+      { "weight_class": "3U", "weight_g": 88, "weight_confidence": "measured", "grip_size": "G4/G5/G6", "balance_point_mm": 310, "balance_confidence": "estimated", "balance_specific_to_class": false },
+      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "measured", "grip_size": "G5/G6", "balance_point_mm": 310, "balance_confidence": "estimated", "balance_specific_to_class": false }
     ],
     "review_summary_ja": "エクストラスティッフのシャフトとヘッドヘビーバランスにより、鋭く正確なスマッシュやハーフスマッシュ、スライス系のショットを得意とするラケット。レビューでは「生々しい強打というよりクリーンで精密な一撃」と評価され、シングルスで攻撃的にネット前のスピンショットやジャンプスマッシュを織り交ぜるプレイヤーに向く。Namd素材とコンパクトなヘッド形状の組み合わせにより、インパクトの瞬間にシャトルを弾き出すような鋭い加速感が得られる一方、スイートスポットはシリーズの中でも狭めで、芯を外した際の失速が大きいとの声もある。ドライブ戦や連続レシーブのように素早い振り替えが求められる場面では、ヘッドヘビーな重量配分とシャフトの硬さが相まって振り遅れが生じやすく、前後左右の切り返しもやや遅くなるため、基礎技術が未熟な初心者には扱いづらいという指摘もある。より前衛寄りのAstrox 88D系統と比較すると、こちらは後衛からの一撃で沈める直線的なパワー伝達を重視した設計とされ、タイミングを合わせて強打を集中させたいシングルスのアタッカーに向いたモデルと位置づけられている。リーニンでは、AxForce 100(約¥33,000・Extra Stiff・ヘッドヘビー、価格差¥5,500)・AxForce 100 II(約¥33,000・Extra Stiff・ヘッドヘビー、価格差¥5,500)・AxForce 100 MAX(約¥33,000・Extra Stiff・ヘッドヘビー、価格差¥5,500)・AxForce 90 Dragon Max(約¥30,800・Extra Stiff・ヘッドヘビー、価格差¥7,700)が近い性格のラケットとして挙げられる。",
     "sources": [
@@ -83,8 +83,8 @@
     "price_jpy_approx": 37400,
     "balance_note": "価格はヨネックス公式オンラインショップ(yonexshop.jp)にて2026年10月確認(以前の¥28,160から更新)。ヨネックス公式サイト(yonex.co.jp)の現行ラインナップ掲載ページで素材構成・推奨張力を確認・更新(2026年9月確認)。以前のデータでは推奨張力を全重量クラス一律「20-28 lbs」としていたが、公式では4U「19-27 lbs」・3U「20-28 lbs」とクラス別に異なるため訂正した。独立レビューサイトの290mmを採用(Yonexの「イーブンバランス」表記と整合)。別の採寸データベースでは305〜313mmという高めの値もあるが、これはグリップ除去・張り直し後の測定によるもので、標準的な販売状態とは条件が異なる。全重量クラス共通の目安として使用。",
     "variants": [
-      { "weight_class": "3U", "weight_g": 88, "weight_confidence": "measured", "balance_point_mm": 290, "balance_confidence": "estimated", "balance_specific_to_class": false },
-      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "measured", "balance_point_mm": 290, "balance_confidence": "estimated", "balance_specific_to_class": false }
+      { "weight_class": "3U", "weight_g": 88, "weight_confidence": "measured", "grip_size": "G4/G5/G6", "balance_point_mm": 290, "balance_confidence": "estimated", "balance_specific_to_class": false },
+      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "measured", "grip_size": "G5/G6", "balance_point_mm": 290, "balance_confidence": "estimated", "balance_specific_to_class": false }
     ],
     "review_summary_ja": "イーブンバランス・硬めシャフトのコントロール系ラケットで、上級者向けとされる。レビューではPOCKETING BOOSTER構造によるシャトルの捕まりの良さとハンドリングの精度が評価され、狙った場所に鋭く返球しやすい一方、パワー重視のプレイヤーには物足りないという指摘もある。シャフトが硬めに設定されているため、しっかりとスイングスピードを乗せられる上級者であればコンパクトな振りでも威力あるショットを打ち分けられるが、スイングが遅いプレーヤーがパワー不足を感じやすい点には注意が必要とされる。ネット前でのタッチプレーやヘアピン、速いテンポでのブロック対応に強みがあるとされ、シングルスでは相手の隙を突く技術派、ダブルスでは前衛でのタッチプレーが得意な選手に向いている。上位モデルのArcsaber 11と比較すると価格を抑えつつ近い打球感を狙ったポジションに位置づけられるモデルである。リーニンの登録ラケットには明確に対応する機種がないが、あえて選ぶならHalbertec 9000(約¥31,900・Medium・イーブンバランス)が比較対象になる。違いとして、フレックスはリーニン側がMedium(本機はStiff)、バランスは同じイーブンバランス、価格はリーニン側が約¥5,500低い、スイングウェイトは本機4U約30.0に対しリーニン側4U約33.3(リーニン側が重め)。",
     "sources": [
@@ -1320,8 +1320,8 @@
     "price_jpy_approx": 20900,
     "balance_note": "AX99-Pと同様、公式資料は「ヘッドヘビー」の区分表示のみでmm単位のバランスポイント実測値は非公開。 ヨネックス公式の相対マトリクス図(Racquet Selector)における他機種との位置関係から算出した推定値であり、独自の実測データではない。",
     "variants": [
-      { "weight_class": "3U", "weight_g": 88, "weight_confidence": "estimated", "grip_size": null, "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 304, "balance_confidence": "estimated", "balance_specific_to_class": false },
-      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": null, "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 304, "balance_confidence": "estimated", "balance_specific_to_class": false }
+      { "weight_class": "3U", "weight_g": 88, "weight_confidence": "estimated", "grip_size": "G4/G5/G6", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 304, "balance_confidence": "estimated", "balance_specific_to_class": false },
+      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": "G5/G6", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 304, "balance_confidence": "estimated", "balance_specific_to_class": false }
     ],
     "review_summary_ja": "AX99-Pと同コンセプトで開発された中級者向けモデルで、トッププレーヤー志向の強打と打ち分けやすさを両立させることを狙っている。インパクトの感触はPROよりもやや柔らかく、スイートスポットも広めでミスヒットへの許容度が高いと評価されている。ミドルフレックスのシャフトによりスイングパワーを伝えやすく、パワーと安定性を両立させたい中〜上級者に向くモデルとされる。NANOMESH NEOシャフトの採用によりPROのNamdシャフトよりもしなやかな打感となっており、ヘッドヘビー設計そのものは引き継ぎつつも、スイングスピードがまだ安定しない層でもオーバーヘッドの威力を出しやすいとされる。AX99-Pと同時発売されたことで、上位モデルへのステップアップ候補としても紹介されることが多かったモデルである。リーニンの登録ラケットには明確に対応する機種がないが、あえて選ぶならAxForce 70(約¥27,500・Medium・ヘッドヘビー)が比較対象になる。違いとして、フレックスは同じMedium、バランスは同じヘッドヘビー、価格はリーニン側が約¥6,600高い、スイングウェイトは本機4U約34.5に対しリーニン側4U約35.5(ほぼ同程度)。",
     "sources": [
@@ -1378,8 +1378,8 @@
     "price_jpy_approx": 30800,
     "balance_note": "公式資料はヘッドヘビー区分のみでmm単位のバランスポイント値の公開はなし。独立レビューではPROよりヘッド側が軽く感じられ「ヘッドライト的」と表現されることもあるが、体感評価であり実測値の裏付けは確認できていない。 ヨネックス公式の相対マトリクス図(Racquet Selector)における他機種との位置関係から算出した推定値であり、独自の実測データではない。",
     "variants": [
-      { "weight_class": "3U", "weight_g": 88, "weight_confidence": "estimated", "grip_size": null, "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 307, "balance_confidence": "estimated", "balance_specific_to_class": false },
-      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": null, "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 307, "balance_confidence": "estimated", "balance_specific_to_class": false }
+      { "weight_class": "3U", "weight_g": 88, "weight_confidence": "estimated", "grip_size": "G4/G5/G6", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 307, "balance_confidence": "estimated", "balance_specific_to_class": false },
+      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": "G5/G6", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 307, "balance_confidence": "estimated", "balance_specific_to_class": false }
     ],
     "review_summary_ja": "PROと同じダブルス後衛コンセプトながら、ヘッド側の重さがPROより軽く感じられ、振り抜きが速く前衛での対応もしやすいと評価されている。後衛からのパワーは十分に出せる一方、フレームの硬さはPROよりやや控えめで「中空感」のある打感との声もある。総じてパワーと機動力のバランスが良く、PROほどのパワー特化を求めないが後衛での攻撃力は落としたくないプレーヤーに向くとされる。フレーム素材がPROのCFRからCSRに変更されており、剛性をやや抑えた分、しなりを活かした柔らかいパワー伝達が特徴とされる。台湾製でPROより価格が抑えられている点も踏まえ、同じ88Dのコンセプトをより手に取りやすい形で試したいプレーヤーに向くモデルである。リーニンでは、AxForce 90 New(約¥30,800・Stiff・ヘッドヘビー、同価格)が近い性格のラケットとして挙げられる。",
     "sources": [
