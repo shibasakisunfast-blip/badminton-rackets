@@ -49,8 +49,8 @@
     "price_jpy_approx": 27500,
     "balance_note": "前回調査で採用した306mmは再検証の結果、他モデル(Nanoflare 800 Pro/800LT)の数値との混同の可能性が高く誤りと判断し、独立採寸データベース(bd-boku.com)の298mmに修正。全重量クラス共通の目安として使用。",
     "variants": [
-      { "weight_class": "3U", "weight_g": 88, "weight_confidence": "measured", "balance_point_mm": 298, "balance_confidence": "estimated", "balance_specific_to_class": false },
-      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "measured", "balance_point_mm": 298, "balance_confidence": "estimated", "balance_specific_to_class": false }
+      { "weight_class": "3U", "weight_g": 88, "weight_confidence": "measured", "grip_size": "G5/G6", "balance_point_mm": 298, "balance_confidence": "estimated", "balance_specific_to_class": false },
+      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "measured", "grip_size": "G5/G6", "balance_point_mm": 298, "balance_confidence": "estimated", "balance_specific_to_class": false }
     ],
     "review_summary_ja": "ヘッドライトバランスと360°レイザーフレームによる空気抵抗の低減で、振り抜きの速さと瞬間的な弾きの良さを追求したスピード系ラケット。実打レビューでは「振り負けない硬さと弾きの良さで気持ちのいいドライブが打てる」と評価され、ダブルスの前衛や素早いレシーブ・ドライブ展開を得意とするプレイヤーに向く。Nanometricスリムシャフトにより手元の操作感が軽く、速いテンポのラリーでもラケット面を素早く作り直せる点が評価される一方、ヘッド側の質量が軽い分、クリアやスマッシュなど生の威力を求めるプレイには不向きで、後衛からの一撃必殺を狙うスタイルとは相性が良くないとされる。ドロップやネット前の繊細なタッチショットでは、球持ちの短さゆえに感覚がつかみにくいという声もあり、シャトルを長く乗せて操作したいプレーヤーには不向きとの指摘もある。総じて、パワーよりもテンポとタッチの速さを優先するダブルスの前衛的なプレースタイルに適したモデルである。リーニンの登録ラケットには明確に対応する機種がないが、あえて選ぶならBladeX 880 Shida(約¥33,000・Medium・ヘッドライト)が比較対象になる。違いとして、フレックスは同じMedium、バランスは同じヘッドライト、価格はリーニン側が約¥5,500高い、スイングウェイトは本機4U約32.5に対しリーニン側4U約30.0(リーニン側が軽め)。本機は現在ヨネックス公式ラインナップに掲載のない旧モデルである。",
     "sources": [
@@ -61,7 +61,8 @@
       "https://www.ckyew.com/post/yonex-nanoflare-800-review",
       "https://us.yonex.com/products/nanoflare-800pro",
       "https://www.windsorracket.co.jp/shop/g/g23NF-800P-2693U4/",
-      "https://badminton-navi.net/racket/detail/455"
+      "https://badminton-navi.net/racket/detail/455",
+      "https://www.yonex.co.jp/company/pr/pdf/190820.pdf"
     ]
   },
   {
