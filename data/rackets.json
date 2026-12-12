@@ -598,7 +598,7 @@
     "short_label": "AXFBBang",
     "product_code": "AYPT289 / AYPT291",
     "product_code_note": "Li-Ning公式中国カタログ(2026SS)の「雷霆BIGBANG黒色/珍珠白」ページでAYPT289(黒)・AYPT291(珍珠白)を確認(中国カタログ上は青少系列に分類されているが製品自体は年齢を問わず流通)。日本正規代理店Funportでは「AxForce Big Bang」は7Uのみの取り扱いで、4U/5Uは海外(インド/UK/中国)展開のみ。日本では別モデル「AxForce Big Bang New(AXBBN)」が4U6/5U6で並売されている(別エントリとして登録済み)。",
-    "release_year": null,
+    "release_year": "2023",
     "head_balance": "Head Heavy",
     "flex": "Flexible",
     "shaft_material": "MED高弾性カーボンファイバー",
@@ -615,7 +615,8 @@
       "https://www.badmintonlabs.com/racquets/li-ning-axforce-big-bang",
       "https://in.lining.studio/products/axforce-big-bang-5u",
       "https://badminton-navi.net/racket/detail/629",
-      "https://www.racquetsproshop.ca/product-page/li-ning-axforce-bigbang-7u-70g-black-badminton-racquet"
+      "https://www.racquetsproshop.ca/product-page/li-ning-axforce-bigbang-7u-70g-black-badminton-racquet",
+      "https://www.shopnings.com/li-ning-axforce-big-bang-badminton-racket/"
     ]
   },
   {
@@ -2297,7 +2298,7 @@
     "short_label": "NFJunior",
     "product_code": "NF-JR",
     "product_code_note": "台湾製。カラーはシアン(470)、ブルーグリーン(749)などジュニア向け限定色。レギュラー長(競技規定サイズ)のジュニア専用ラケット。",
-    "release_year": null,
+    "release_year": "2019",
     "head_balance": "Head Light",
     "flex": "Flexible",
     "shaft_material": "カーボンシャフト(内蔵T型ジョイント)",
@@ -2312,7 +2313,8 @@
     "sources": [
       "https://yonexshop.jp/item/detail/1_1_NF-JR_1/470",
       "https://www.racket.co.jp/product/ynx-nf-jr-yv.html",
-      "https://kakaku.com/item/S0000866575/"
+      "https://kakaku.com/item/S0000866575/",
+      "https://racquetnetwork.com/which-yonex-nanoflare-is-best-for-me/"
     ]
   },
   {
@@ -2378,7 +2380,7 @@
     "short_label": "NF-300",
     "product_code": "NF-300",
     "product_code_note": "ナノフレア200の後継モデル。複数カラー(210, 308, 530, 682等)で世代を跨いで販売されており、2025SSに新色が追加されている。",
-    "release_year": null,
+    "release_year": "2023",
     "head_balance": "Head Light",
     "flex": "Flexible",
     "shaft_material": "カーボン(内蔵T型ジョイント)",
@@ -2393,7 +2395,8 @@
     "sources": [
       "https://yonexshop.jp/item/detail/1_1_NF-300_1/308",
       "https://badminton-navi.net/racket/detail/620",
-      "https://itomurablog.com/nanoflare-300-review/"
+      "https://itomurablog.com/nanoflare-300-review/",
+      "https://rareracquets.com/guides/yonex-nanoflare-rackets/"
     ]
   },
   {
