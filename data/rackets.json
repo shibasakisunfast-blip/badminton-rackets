@@ -182,7 +182,7 @@
     "price_jpy_approx": 19800,
     "balance_note": "3つの独立した販売店・レビューサイトで同一の315mmが一致しており信頼度は高い。72gという超軽量フレームながら意図的にヘッドヘビーに設計されており、軽さと振りの重さ(スイングパワー)を両立させるWindstormシリーズ特有の設計思想による。この「Windstorm 72」モデルは単一重量クラス(6U/W1)のみの展開で、他の重量バリエーションは確認できなかった。Li-Ning公式中国カタログ(2026SS)の「风暴72黒色/晴空蓝」ページ(AYPT437/AYPT431)では素材はフレーム・シャフトともSTD高弾性カーボンファイバーとシンプルな構成であることを確認、打感特性は「やや軟らかめ・軽め」でFlexible区分と一致。",
     "variants": [
-      { "weight_class": "6U (W1)", "weight_g": 72, "weight_confidence": "measured", "grip_size": "G6", "grip_length_mm": 200, "overall_length_mm": 675, "balance_point_mm": 315, "balance_confidence": "measured", "balance_specific_to_class": true }
+      { "weight_class": "6U (W1)", "weight_g": 72, "weight_confidence": "measured", "grip_size": "G6", "shaft_diameter_mm": 7.0, "grip_length_mm": 200, "overall_length_mm": 675, "balance_point_mm": 315, "balance_confidence": "measured", "balance_specific_to_class": true }
     ],
     "review_summary_ja": "公式スペックはW1(6U)・72g、ヘッドヘビーバランス、柔らかいシャフト(F)の超軽量モデルで、初心者・女性・ジュニア向けの入門用として位置づけられている。レビューでは「軽く柔らかくて振り抜きやすい」「適度なヘッドの重さでオーバーヘッドクリアも打ちやすい」と評価され、スイング速度と取り回しの良さが高く評価されている一方、パワー自体は控えめで、上級者向けというよりは初〜中級者向けのエントリーモデルとして紹介されている。72gという極端な軽量フレームながら意図的にヘッドヘビーに設計されている点がWindstormシリーズ共通の思想で、非力なプレーヤーでも遠心力を利用してある程度の飛距離とスマッシュスピードを確保しやすいとされる。シャフトが柔らかい分、強打の正確なコントロールよりもシャトルを乗せて運ぶ打ち方に向いており、長時間のラリーでも手首や腕への負担が少ないという声もある。バドミントンを始めたばかりで、まずは振り抜く感覚を身につけたい層に向くモデルである。スペック(Head Heavy・Flexible・6Uでスイングウェイト約33という軽量入門設計)と初心者・ジュニア向けの扱いやすさという評価傾向を総合すると、ヨネックスでは同じく軽量で扱いやすいAstrox 11が近い性格のラケットと言える。",
     "sources": [
@@ -190,7 +190,8 @@
       "https://www.badmintonbay.com/li-ning-windstorm-72-black-badminton-racket.html",
       "https://www.badmintoncn.com/cbo_eq/view.php?eid=6657",
       "http://www.ctsports.com.cn/article-90989.html",
-      "https://yumo.ca/products/li-ning-extra-skill-windstorm-72-badminton-racket-black"
+      "https://yumo.ca/products/li-ning-extra-skill-windstorm-72-badminton-racket-black",
+      "https://thegodofsports.com/products/li-ning-windstorm-72-badminton-racket-black-charcoal-peach"
     ]
   },
   {
@@ -499,7 +500,7 @@
     "price_jpy_approx": 29700,
     "balance_note": "メーカー公式(liningtw.com)および海外代理店サイトでは「頭重」との定性的記述で一致しているが、バランスポイントの具体的な数値(mm)はLightモデル専用としては信頼できる情報源から確認できなかった。中国語圏のレビュー等で言及される300〜304mm前後の数値はベースモデル「AxForce 80」のものであり、シャフト構造が異なるLightモデルにそのまま適用できるか未確認のため、本データでは不明としている。日本正規代理店Funportでは4U(約80〜84g)・5U(約75〜79g)ともグリップサイズG6で販売されており、重量帯はほぼ一致。Li-Ning公式中国カタログ(2026SS)の「打感特性」では4U「やや軟らかめ・適中」、5U「やや軟らかめ・やや軽め」表記のため、一時FlexをFlexibleからMediumに訂正したが、ユーザー指示によりファンポートのWEBカタログ・マトリクス表での配置を優先し、Flexibleに戻した。フレーム素材は無印AxForce 80と同一(M40X+ULTRA高弾性カーボンファイバー)である点も確認できた。",
     "variants": [
-      { "weight_class": "4U", "weight_g": 82, "weight_confidence": "measured", "grip_size": "G6", "balance_point_mm": null, "balance_confidence": "unknown", "balance_specific_to_class": false },
+      { "weight_class": "4U", "weight_g": 82, "weight_confidence": "measured", "grip_size": "G6", "shaft_diameter_mm": 6.6, "grip_length_mm": 200, "balance_point_mm": null, "balance_confidence": "unknown", "balance_specific_to_class": false },
       { "weight_class": "5U", "weight_g": 77, "weight_confidence": "measured", "grip_size": "G6", "balance_point_mm": null, "balance_confidence": "unknown", "balance_specific_to_class": false }
     ],
     "review_summary_ja": "AxForce 80 Lightは2025年発売の新モデルで、王适娴(ワン・シーシェン)やポーンパウィー・チョーチュワンらが使用する軽量オフェンス系ラケットとして紹介されている。海外レビューでは軽量ながら頭重バランスによりパワーを維持しつつ、6.6mm極細シャフトのおかげでスイングスピードと取り回しの良さを両立していると評価されている。フレックスは公式表記で「やや柔らかめ」とされ、シャフトのしなりを活かした高い反発性能とラケットワークの速さが特徴とされる。無印AxForce80と同じフレーム素材(M40X+ULTRA高弾性カーボンファイバー)を採用しながら、シャフト構成にT1100を加えてしなりの質を変えることで、より軽い力でもヘッドスピードを出しやすいようチューニングされているとみられる。4U・5Uという軽量クラスのみの展開のため、体力面でパワー系の上位モデルを振り切れないが、攻撃的なプレースタイルを維持したいプレーヤーの受け皿としても位置づけられる。主に、パワーを犠牲にせずに素早いラケット操作を求めるダブルスプレーヤーやオールラウンドの上級者向けとして位置づけられている。スペック(Flexible・ヘッドヘビー・4U/5U)と価格帯(約¥29,700)を総合すると、ヨネックスでは価格差¥7,020のAstrox 66(約¥22,680)がフレックス(Flexible)・バランス(ヘッドヘビー)ともに一致する最も近い性格のラケットと言えるが、Astrox66は現在ヨネックス公式ラインナップから外れており(生産終了の可能性)、正確なバランスポイント(mm)も非公表のため、厳密な数値比較はできない点に留意。現行ラインナップ内で近いのはAstrox 77 Tour(約¥28,600)で、フレックスはやや硬めのMedium区分になる。",
@@ -507,7 +508,9 @@
       "https://www.liningtw.com/products/aypv035",
       "https://li-ningfamily.de/products/li-ning-axforce-80-light",
       "https://www.shopnings.com/li-ning-axforce-80-light-badminton-racket/",
-      "https://joybadminton.com/products/li-ning-axforce-80-light-white-blue-4ug6"
+      "https://joybadminton.com/products/li-ning-axforce-80-light-white-blue-4ug6",
+      "https://tp-sports.com.au/products/li-ning-axforce-80-light-4u-badminton-racket",
+      "https://badmintontoronto.com/product/badminton-racket-axforce-80-4u-white/"
     ]
   },
   {
@@ -590,14 +593,15 @@
     "price_jpy_approx": 13200,
     "balance_note": "台湾Li-Ning公式サイトでは打感「軟」・揮重(スイングウェイト)「軽」とのみ記載され、具体的なバランスポイント(mm)の公表値は見つからなかった。一部の海外通販サイトはヘッドヘビー傾向と説明しているが、5U専用の超軽量モデルであるため、他のAXFORCE上位モデルほど極端なヘッドヘビー感ではないと考えられる。日本正規代理店Funportでは重量77g±2gと明記されており、グリップサイズはG6。 ユーザー指摘によりLi-Ning公式印刷カタログ(2026、雷霆/AXFORCE硬さマトリクス画像)のスイングウェイト軸の位置から再推定(AxForce放射図の既知実測点18件の「縦位置→SW」回帰、相関R=0.88)し、放射図でBig Bang 7Uに次いで軽い位置にあることから、5Uのバランスポイントを294mm(推定SW約29.0)と推定して追加した(メーカー公表値ではなく、チャート位置からの推定)。",
     "variants": [
-      { "weight_class": "5U", "weight_g": 77, "weight_confidence": "measured", "grip_size": "G6", "balance_point_mm": 294, "balance_confidence": "estimated", "balance_specific_to_class": false }
+      { "weight_class": "5U", "weight_g": 77, "weight_confidence": "measured", "grip_size": "G6", "shaft_diameter_mm": 7.0, "balance_point_mm": 294, "balance_confidence": "estimated", "balance_specific_to_class": false }
     ],
     "review_summary_ja": "AXFORCE30 EX-Lightは2025年に登場したシリーズ内でも最軽量クラス(5U)の攻撃系モデルで、軽さを生かした速いスイングスピードと取り回しの良さを重視した設計とされる。Sonic Boom Systemによりインパクト音を強調する演出が搭載され、スマッシュ時の打感・音のフィードバックが特徴として紹介されている。海外通販サイトの説明では、パワー重視というよりはスピード・コントロール・精度を重視する中級〜上級者向けで、守備からのカウンター攻撃にも向くとされる。同じ30番台の姉妹モデル「EX-STRONG」(4U)がパワー寄りの性格とされるのに対し、EX-Lightは軽さと振り抜きの速さを優先したコンセプトで住み分けられており、どちらを選ぶかは体力やプレースタイルに応じた判断が推奨されている。上位モデル(AXFORCE60/70等)に比べるとエントリー〜ミドルクラスの位置づけで、独立系メディアによる詳細なレビューはほとんど見つからなかった。スペック(Flexible・ヘッドヘビー・5U専用の超軽量クラス)と価格帯(約¥13,200という入門価格帯)を総合すると、ヨネックスでは価格差¥3,300のAstrox 11(約¥16,500)がフレックス・バランスともに一致する近い性格のラケットと言える。",
     "sources": [
       "https://www.liningtw.com/products/aypv005-5",
       "https://prokicksports.com/en-us/products/li-ning-axforce-30-ex-light-badminton-racquet-ultra-lightweight-5g6-grip-unstrung-for-speed-control-light-pink",
       "https://shopbadmintononline.com/badminton-racket-axforce-30-5u-p-3974.html",
-      "https://www.shopnings.com/li-ning-axforce-30-ex-strong-ex-light-badminton-racket/"
+      "https://www.shopnings.com/li-ning-axforce-30-ex-strong-ex-light-badminton-racket/",
+      "https://www.eliteshuttler.com/products/li-ning-axforce-30-ex-light"
     ]
   },
   {
