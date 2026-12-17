@@ -45,7 +45,8 @@ badminton-rackets/
 | `flex` | `Flexible` / `Medium` / `Stiff` / `Extra Stiff` のいずれか（マトリクス図のX軸） |
 | `shaft_material` / `frame_material` | 素材情報 |
 | `string_tension_lbs` | 推奨ストリングテンション |
-| `price_jpy_approx` | 参考価格(円) |
+| `price_jpy_approx` | 参考価格(円・税込) |
+| `price_tax_verified` | 税込か確認できない価格だけ `false` を指定 |
 | `review_summary_ja` | レビューサイトの内容を要約した日本語文（出典に基づくもののみ） |
 | `sources` | 参照した情報源のURL一覧（詳細モーダルにリンク表示） |
 

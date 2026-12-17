@@ -246,6 +246,8 @@
     "frame_material": "ULTRA高弾性カーボンファイバー+高分子蓄力制振材",
     "string_tension_lbs": "3U ≤31 lbs / 4U ≤30 lbs",
     "price_jpy_approx": 33000,
+    "price_tax_verified": false,
+    "price_note": "国内の税込表示を確認できていない目安の価格。",
     "balance_note": "情報源によりバランス値に幅がある。intobadminton.comの実測(4U、ガット張り後88.6g)では308mmと報告される一方、別のレビュー(spinservesports.com.au)では同じ4Uクラスで295〜300mm程度としており、約10〜15mmの差がある。台湾Li-Ning公式サイトには「初代比でフレーム重心が5〜7mm前方へ移動」という定性的な記述はあるが、mm単位の確定値は掲載されていない。日本正規代理店Funportでは価格33,000円、3U/4UともグリップサイズG5で販売(4Uは在庫切れの場合あり)。Flexの経緯: Li-Ning公式中国カタログ(2026SS)テキスト版の「打感特性」では3U/4Uとも「適中(普通)」表記のためMediumに訂正→ユーザー指示によりファンポートのWEBカタログ・マトリクス表を優先しStiffに戻した→さらに最新のLi-Ning公式印刷カタログ(2026、雷霆/AXFORCE硬さマトリクス画像)ではAxForce100・AxForce90 Dragon Maxと同じ最硬グループに密集しており、この最新公式画像を最優先とするユーザー指示によりExtra Stiffに更新した。ユーザー指示によりヨネックス Astrox 100ZZ 3U(SW38.8)との一致を試みたが、AxForce放射図内の既知実測点(AxForce100/90 Dragon Max/90 Tiger Max/80、いずれも3U)から求めた「縦位置→SW」の回帰式で検証すると、AXFORCE100IIはAxForce90 Dragon Maxと放射図上で全く同じ高さにあり、SWは約36.4相当と推定され、AX100ZZ(38.8)とは整合しないことが判明。ユーザー指示により放射図自体の内部一貫性を優先し、3Uのバランスポイントを回帰式予測値に基づき308mm→304mmに再調整した。その後、ユーザー指摘によりAXFORCEシリーズ全体のバランスポイントを一律+5mm調整(推定値に変更)。3U:304mm→309mm、4U:308mm→313mm。 ユーザー指摘によりLi-Ning公式印刷カタログ(2026、雷霆/AXFORCE硬さマトリクス画像)のスイングウェイト軸の位置から再推定(AxForce放射図の既知実測点18件の「縦位置→SW」回帰、相関R=0.88)し、4Uは3Uよりも明確に軽い位置にプロットされていたため、4Uのバランスポイントを313mm→308mm(推定SW約36.4、3Uの約38.2より軽い)へ修正した。",
     "variants": [
       { "weight_class": "3U", "weight_g": 87.5, "weight_confidence": "estimated", "grip_size": "G5", "shaft_diameter_mm": 6.2, "overall_length_mm": 675, "balance_point_mm": 309, "balance_confidence": "estimated", "balance_specific_to_class": false },
@@ -498,6 +500,8 @@
     "frame_material": "M40X+ULTRA高弾性カーボンファイバー",
     "string_tension_lbs": "4U ≤30 lbs / 5U ≤29 lbs",
     "price_jpy_approx": 29700,
+    "price_tax_verified": false,
+    "price_note": "国内の税込表示を確認できていない目安の価格。",
     "balance_note": "メーカー公式(liningtw.com)および海外代理店サイトでは「頭重」との定性的記述で一致しているが、バランスポイントの具体的な数値(mm)はLightモデル専用としては信頼できる情報源から確認できなかった。中国語圏のレビュー等で言及される300〜304mm前後の数値はベースモデル「AxForce 80」のものであり、シャフト構造が異なるLightモデルにそのまま適用できるか未確認のため、本データでは不明としている。日本正規代理店Funportでは4U(約80〜84g)・5U(約75〜79g)ともグリップサイズG6で販売されており、重量帯はほぼ一致。Li-Ning公式中国カタログ(2026SS)の「打感特性」では4U「やや軟らかめ・適中」、5U「やや軟らかめ・やや軽め」表記のため、一時FlexをFlexibleからMediumに訂正したが、ユーザー指示によりファンポートのWEBカタログ・マトリクス表での配置を優先し、Flexibleに戻した。フレーム素材は無印AxForce 80と同一(M40X+ULTRA高弾性カーボンファイバー)である点も確認できた。",
     "variants": [
       { "weight_class": "4U", "weight_g": 82, "weight_confidence": "measured", "grip_size": "G6", "shaft_diameter_mm": 6.6, "grip_length_mm": 200, "balance_point_mm": null, "balance_confidence": "unknown", "balance_specific_to_class": false },
@@ -529,7 +533,7 @@
     "frame_material": "M40X+ULTRA高弾性カーボンファイバー",
     "string_tension_lbs": "4U ≤30 lbs / 5U ≤29 lbs",
     "price_jpy_approx": 27500,
-    "price_note": "実売は22,000円前後、メーカー希望小売価格は27,500円程度とサイトにより表記に差がある。",
+    "price_note": "Funport 2026カタログの本体価格は27,500円(税込)。実売は22,000円前後の店舗もある。",
     "balance_note": "ユーザー提供のスペック表(公式規格表ベース)により4U:300mm/5U:300mmおよび実測重量に更新。以前のWeb調査ではmm値を確認できていなかった。日本正規代理店Funportでは4U=G5、5U=G6で販売(以前のデータでは逆に記録されていたため訂正)。その後、ユーザー指摘によりAXFORCEシリーズ全体のバランスポイントを一律+5mm調整(推定値に変更)。4U/5U:300mm→305mm。",
     "variants": [
       { "weight_class": "4U", "weight_g": 84.4, "weight_confidence": "measured", "grip_size": "G5", "shaft_diameter_mm": 6.6, "grip_length_mm": 200, "overall_length_mm": 675, "balance_point_mm": 305, "balance_confidence": "estimated", "balance_specific_to_class": true },
@@ -560,7 +564,7 @@
     "frame_material": "MED高弾性カーボンファイバー",
     "string_tension_lbs": "4U ≤30 lbs / 5U ≤29 lbs",
     "price_jpy_approx": 26400,
-    "price_note": "実売は21,000円前後、メーカー希望小売価格は26,400円程度とサイトにより表記に差がある。",
+    "price_note": "Funport 2026カタログの本体価格は26,400円(税込)。実売は21,000円前後の店舗もある。",
     "balance_note": "ユーザー提供のスペック表(公式規格表ベース)により4U:298mm/5U:302mmおよび実測重量に更新。以前のWeb調査ではmm値を確認できていなかった。日本正規代理店Funportでは4U=G5、5U=G6で販売(以前のデータでは5UもG5と記録していたため訂正)。その後、ユーザー指摘によりAXFORCEシリーズ全体のバランスポイントを一律+5mm調整(推定値に変更)。4U:298mm→303mm、5U:302mm→307mm。 ユーザー指摘によりLi-Ning公式印刷カタログ(2026、雷霆/AXFORCE硬さマトリクス画像)のスイングウェイト軸の位置から再推定(AxForce放射図の既知実測点18件の「縦位置→SW」回帰、相関R=0.88)し、4Uのバランスポイントを303mm→306mm(推定SW約34.8、5Uの約33.3より重い)へ修正した。",
     "variants": [
       { "weight_class": "4U", "weight_g": 82.1, "weight_confidence": "measured", "grip_size": "G5", "shaft_diameter_mm": 6.8, "grip_length_mm": 205, "overall_length_mm": 675, "balance_point_mm": 306, "balance_confidence": "estimated", "balance_specific_to_class": true },
@@ -591,6 +595,8 @@
     "frame_material": "STD高弾性カーボン",
     "string_tension_lbs": "5U ≤28 lbs",
     "price_jpy_approx": 13200,
+    "price_tax_verified": false,
+    "price_note": "国内の税込表示を確認できていない目安の価格。",
     "balance_note": "台湾Li-Ning公式サイトでは打感「軟」・揮重(スイングウェイト)「軽」とのみ記載され、具体的なバランスポイント(mm)の公表値は見つからなかった。一部の海外通販サイトはヘッドヘビー傾向と説明しているが、5U専用の超軽量モデルであるため、他のAXFORCE上位モデルほど極端なヘッドヘビー感ではないと考えられる。日本正規代理店Funportでは重量77g±2gと明記されており、グリップサイズはG6。 ユーザー指摘によりLi-Ning公式印刷カタログ(2026、雷霆/AXFORCE硬さマトリクス画像)のスイングウェイト軸の位置から再推定(AxForce放射図の既知実測点18件の「縦位置→SW」回帰、相関R=0.88)し、放射図でBig Bang 7Uに次いで軽い位置にあることから、5Uのバランスポイントを294mm(推定SW約29.0)と推定して追加した(メーカー公表値ではなく、チャート位置からの推定)。",
     "variants": [
       { "weight_class": "5U", "weight_g": 77, "weight_confidence": "measured", "grip_size": "G6", "shaft_diameter_mm": 7.0, "balance_point_mm": 294, "balance_confidence": "estimated", "balance_specific_to_class": false }
@@ -773,6 +779,8 @@
     "frame_material": "MED高弾性カーボンファイバー",
     "string_tension_lbs": "4U ≤30 lbs / 5U ≤29 lbs(5Uは中国のみ、日本未展開)",
     "price_jpy_approx": 27500,
+    "price_tax_verified": false,
+    "price_note": "国内の税込表示を確認できていない目安の価格。",
     "balance_note": "実測または公式スペックシートでのバランスポイント(mm)は情報源から確認できなかった。中国の通販サイト・記事は素材構成や中羽在線での評価(8.9点)には言及するが、具体的な数値バランスポイントの記載がなく、複数ソースで整合する数値が得られなかったためnullとしている。Li-Ning公式中国カタログ(2026SS)の「战戟7000青玉蓝霞光紫」ページでは中国国内で4U/5Uの2クラス展開(素材はフレーム・シャフトともMED/ULTRA高弾性カーボンファイバーとシンプルな構成)であることを確認。打感特性は4U「適中・適中」でMedium区分と一致。",
     "variants": [
       { "weight_class": "4U", "weight_g": 82, "weight_confidence": "estimated", "grip_size": "G5", "shaft_diameter_mm": 6.8, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": null, "balance_confidence": "unknown", "balance_specific_to_class": false }
@@ -1571,6 +1579,8 @@
     "frame_material": "高弾性カーボン+VOLUME CUT RESIN+タングステン",
     "string_tension_lbs": "4U: 20-28 lbs / 3U: 21-29 lbs",
     "price_jpy_approx": 16000,
+    "price_tax_verified": false,
+    "price_note": "メーカー希望小売価格はオープン価格(2021年のヨネックス発表)。掲載額は実勢に基づく目安で、税込かどうかは確認できていません。価格.comの最安値は16,500円(税込、2026-12-16時点)。",
     "balance_note": "バランスポイントのmm数値は情報源から確認できず、公式・レビューサイトいずれも定性的な「イーブン〜ややヘッドヘビー」評価にとどまる。 ヨネックス公式の相対マトリクス図(Racquet Selector)における他機種との位置関係から算出した推定値であり、独自の実測データではない。",
     "variants": [
       { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": "G5", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 302, "balance_confidence": "estimated", "balance_specific_to_class": false },
@@ -1601,6 +1611,8 @@
     "frame_material": "高弾性カーボン+VOLUME CUT RESIN",
     "string_tension_lbs": "4U: 20-28 lbs / 3U: 21-29 lbs",
     "price_jpy_approx": 18700,
+    "price_tax_verified": false,
+    "price_note": "メーカー希望小売価格はオープン価格(2021年のヨネックス発表)。掲載額は実勢に基づく目安で、税込かどうかは確認できていません。",
     "balance_note": "メーカー公表の実測バランス値(mm)は情報源では確認できなかった。前衛(S)向けのイーブンバランス寄り設計とされるが、具体的な数値データは入手できていない。 ヨネックス公式の相対マトリクス図(Racquet Selector)における他機種との位置関係から算出した推定値であり、独自の実測データではない。",
     "variants": [
       { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": "G5", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 670, "balance_point_mm": 293, "balance_confidence": "estimated", "balance_specific_to_class": false },
@@ -1744,6 +1756,7 @@
     "frame_material": "高弾性カーボン+タングステン+Tough G Fiber(グラスファイバー×カーボンナノチューブ複合素材)",
     "string_tension_lbs": "19-27 lbs (4U)",
     "price_jpy_approx": 22680,
+    "price_note": "発売時の希望小売価格21,000円+税を、当時の税率8%で税込にした額(2018年のヨネックス発表)。税率10%では23,100円。",
     "balance_note": "ヨネックス公式は「ヘッドヘビー」とのみ表記し、mm単位のバランスポイント値は公表・確認できなかった。独立レビューでは「ほぼイーブンに近いヘッドヘビー」と評されており、感覚的な評価にとどまる。",
     "variants": [
       { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": "G5/G6", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": null, "balance_confidence": "unknown", "balance_specific_to_class": false }
