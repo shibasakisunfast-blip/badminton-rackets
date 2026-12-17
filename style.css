@@ -404,3 +404,23 @@ footer {
   font-size: 0.78rem;
   padding: 20px;
 }
+
+/* material guide */
+#material-panel summary { cursor: pointer; }
+#material-panel summary h2 { display: inline; }
+#material-panel details[open] summary { margin-bottom: 10px; }
+.mat-title { margin: 16px 0 6px; font-size: 0.95rem; }
+.mat-scroll { overflow-x: auto; }
+.mat-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+.mat-table th, .mat-table td { border-bottom: 1px solid var(--border); padding: 5px 8px 5px 0; text-align: left; vertical-align: middle; }
+.mat-table th { color: var(--text-muted); font-weight: 600; white-space: nowrap; }
+.mat-table td:first-child, .mat-table td:last-child { white-space: nowrap; }
+.mat-bar { display: inline-block; width: 70px; height: 7px; margin-right: 6px; border-radius: 4px; background: var(--accent-soft); vertical-align: middle; }
+.mat-bar span { display: block; height: 100%; border-radius: 4px; background: var(--accent); }
+@media (max-width: 600px) {
+  .mat-bar { display: none; }
+  .mat-table { font-size: 0.76rem; }
+  .mat-table th, .mat-table td { padding-right: 5px; }
+  .mat-table th { white-space: normal; }
+  .mat-table .feature-chip { padding-left: 7px; padding-right: 7px; }
+}

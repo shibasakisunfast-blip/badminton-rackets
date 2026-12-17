@@ -17,6 +17,7 @@ const PIVOT_MM = 100;
 
 let RACKETS = [];
 let FEATURES = {};
+let MATERIALS = [];
 const SELECTED_IDS = new Set();
 
 // Matrix zoom state: matrixViewBox holds the current SVG viewBox window (in the
@@ -71,9 +72,16 @@ async function loadData() {
   } catch (_) {
     FEATURES = {};
   }
+  try {
+    const mres = await fetch("data/materials.json", { cache: "no-store" });
+    MATERIALS = mres.ok ? await mres.json() : [];
+  } catch (_) {
+    MATERIALS = [];
+  }
   populateBrandFilter();
   renderMatrix(RACKETS);
   renderList();
+  renderMaterialGuide();
 }
 
 function populateBrandFilter() {
@@ -547,7 +555,7 @@ function featuresRowHtml(r) {
 function setupFeatureChips(r) {
   const panel = document.getElementById("feature-detail-panel");
   if (!panel) return;
-  const chips = document.querySelectorAll("#detail-content .feature-chip");
+  const chips = document.querySelectorAll("#detail-content .feature-chip[data-feature]");
   chips.forEach(chip => {
     chip.addEventListener("click", () => {
       const id = chip.dataset.feature;
@@ -568,6 +576,116 @@ function setupFeatureChips(r) {
         ${own && own.note ? `<p style="margin:4px 0;font-size:0.9em;">このラケットでは: ${escapeHtml(own.note)}</p>` : ""}
         <div style="font-size:0.8em;color:var(--text-muted);">${escapeHtml(f.basis || "")}${f.source ? ` <a href="${escapeHtml(f.source)}" target="_blank" rel="noopener" style="color:var(--accent);">出典</a>` : ""}</div>`;
       panel.classList.remove("hidden");
+    });
+  });
+}
+
+// ---- Material dictionary (data/materials.json) ----
+const MATERIAL_GROUPS = [
+  ["carbon", "炭素繊維のグレード"],
+  ["lining", "リーニンの素材区分"],
+  ["generic", "一般的な炭素繊維の表記"],
+  ["other", "炭素繊維以外の素材"],
+];
+
+function materialParts(r, m) {
+  if (!m.pattern) return [];
+  const re = new RegExp(m.pattern);
+  const parts = [];
+  if (re.test(r.frame_material || "")) parts.push("フレーム");
+  if (re.test(r.shaft_material || "")) parts.push("シャフト");
+  return parts;
+}
+
+function materialNumbersHtml(m) {
+  const nums = [];
+  if (m.modulus != null) nums.push(`弾性率(硬さ) ${m.modulus.toLocaleString()} GPa`);
+  if (m.strength != null) nums.push(`引張強度 ${m.strength.toLocaleString()} MPa`);
+  if (m.elongation != null) nums.push(`伸び ${m.elongation}%`);
+  return nums.length ? `<p style="margin:4px 0;font-size:0.9em;">${nums.join(" / ")}</p>` : "";
+}
+
+function materialDetailHtml(m, parts) {
+  return `
+    <strong>${escapeHtml(m.name)}</strong> <span style="font-size:0.8em;color:var(--text-muted);">${escapeHtml(m.maker)}</span>
+    ${materialNumbersHtml(m)}
+    <p style="margin:4px 0;color:var(--text);">${escapeHtml(m.summary)}</p>
+    <p style="margin:4px 0;color:var(--text);"><b>近い素材との違い:</b> ${escapeHtml(m.compare)}</p>
+    ${parts && parts.length ? `<p style="margin:4px 0;font-size:0.9em;">このラケットでは: ${parts.join("・")}の素材表記に含まれる</p>` : ""}
+    <div style="font-size:0.8em;color:var(--text-muted);">${escapeHtml(m.basis)}${m.source ? ` <a href="${escapeHtml(m.source)}" target="_blank" rel="noopener" style="color:var(--accent);">出典</a>` : ""}</div>`;
+}
+
+function materialsRowHtml(r) {
+  const items = MATERIALS.filter(m => materialParts(r, m).length);
+  if (!items.length) return "";
+  const chips = items.map(m => `<button type="button" class="feature-chip" data-material="${escapeHtml(m.id)}">${escapeHtml(m.name)}</button>`).join("");
+  return `<tr><th>素材解説</th><td>
+    <div class="feature-chips">${chips}</div>
+    <div id="material-detail-panel" class="feature-detail hidden"></div>
+    <div style="font-size:0.75em;color:var(--text-muted);margin-top:4px;">素材名をクリックすると特徴と近い素材との違いが表示されます。</div>
+  </td></tr>`;
+}
+
+function setupMaterialChips(r) {
+  const panel = document.getElementById("material-detail-panel");
+  if (!panel) return;
+  const chips = document.querySelectorAll("#detail-content .feature-chip[data-material]");
+  chips.forEach(chip => {
+    chip.addEventListener("click", () => {
+      const wasActive = chip.classList.contains("active");
+      chips.forEach(c => c.classList.remove("active"));
+      if (wasActive) {
+        panel.classList.add("hidden");
+        return;
+      }
+      chip.classList.add("active");
+      const m = MATERIALS.find(x => x.id === chip.dataset.material);
+      panel.innerHTML = materialDetailHtml(m, materialParts(r, m));
+      panel.classList.remove("hidden");
+    });
+  });
+}
+
+function renderMaterialGuide() {
+  const box = document.getElementById("material-guide");
+  if (!box || !MATERIALS.length) return;
+  const maxMod = Math.max(...MATERIALS.map(m => m.modulus || 0));
+  const maxStr = Math.max(...MATERIALS.map(m => m.strength || 0));
+  const bar = (v, max, unit) => v == null
+    ? `<span style="color:var(--text-muted);">非公表・未確認</span>`
+    : `<span class="mat-bar"><span style="width:${Math.round(v / max * 100)}%"></span></span>${v.toLocaleString()} ${unit}`;
+  const count = m => {
+    const n = RACKETS.filter(r => materialParts(r, m).length).length;
+    return n ? n + "本" : "参考";
+  };
+  const nameButton = m => `<button type="button" class="feature-chip" data-guide="${escapeHtml(m.id)}">${escapeHtml(m.name)}</button>`;
+
+  box.innerHTML = MATERIAL_GROUPS.map(([group, title]) => {
+    const list = MATERIALS.filter(m => m.group === group);
+    const rows = list.map(m => group === "carbon"
+      ? `<tr><td>${nameButton(m)}</td><td>${bar(m.modulus, maxMod, "GPa")}</td><td>${bar(m.strength, maxStr, "MPa")}</td><td>${escapeHtml(m.short)}</td><td>${count(m)}</td></tr>`
+      : `<tr><td>${nameButton(m)}</td><td>${escapeHtml(m.short)}</td><td>${count(m)}</td></tr>`).join("");
+    const head = group === "carbon"
+      ? "<tr><th>素材</th><th>弾性率(硬さ)</th><th>引張強度</th><th>ひとことで</th><th>搭載</th></tr>"
+      : "<tr><th>素材</th><th>ひとことで</th><th>搭載</th></tr>";
+    return `<h3 class="mat-title">${title}</h3>
+      <div class="mat-scroll"><table class="mat-table">${head}${rows}</table></div>
+      <div class="feature-detail hidden" data-guide-panel="${group}"></div>`;
+  }).join("");
+
+  const buttons = box.querySelectorAll("[data-guide]");
+  buttons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const wasActive = btn.classList.contains("active");
+      buttons.forEach(b => b.classList.remove("active"));
+      box.querySelectorAll("[data-guide-panel]").forEach(p => p.classList.add("hidden"));
+      if (wasActive) return;
+      btn.classList.add("active");
+      const m = MATERIALS.find(x => x.id === btn.dataset.guide);
+      const panel = box.querySelector(`[data-guide-panel="${m.group}"]`);
+      panel.innerHTML = materialDetailHtml(m);
+      panel.classList.remove("hidden");
+      panel.scrollIntoView({ block: "nearest", behavior: "smooth" });
     });
   });
 }
@@ -613,6 +731,7 @@ function openDetail(id) {
       <tr><th>硬さ (Flex)</th><td>${escapeHtml(r.flex)}</td></tr>
       <tr><th>フレーム素材</th><td>${escapeHtml(r.frame_material) || "不明"}</td></tr>
       <tr><th>シャフト素材</th><td>${escapeHtml(r.shaft_material) || "不明"}</td></tr>
+      ${materialsRowHtml(r)}
       ${grommetsRowHtml(r)}
       ${featuresRowHtml(r)}
       <tr><th>推奨テンション</th><td>${escapeHtml(r.string_tension_lbs) || "不明"}</td></tr>
@@ -629,6 +748,7 @@ function openDetail(id) {
     </div>
   `;
   setupFeatureChips(r);
+  setupMaterialChips(r);
   document.getElementById("detail-overlay").classList.remove("hidden");
 }
 
