@@ -502,10 +502,10 @@
     "price_jpy_approx": 29700,
     "price_tax_verified": false,
     "price_note": "国内の税込表示を確認できていない目安の価格。",
-    "balance_note": "メーカー公式(liningtw.com)および海外代理店サイトでは「頭重」との定性的記述で一致しているが、バランスポイントの具体的な数値(mm)はLightモデル専用としては信頼できる情報源から確認できなかった。中国語圏のレビュー等で言及される300〜304mm前後の数値はベースモデル「AxForce 80」のものであり、シャフト構造が異なるLightモデルにそのまま適用できるか未確認のため、本データでは不明としている。日本正規代理店Funportでは4U(約80〜84g)・5U(約75〜79g)ともグリップサイズG6で販売されており、重量帯はほぼ一致。Li-Ning公式中国カタログ(2026SS)の「打感特性」では4U「やや軟らかめ・適中」、5U「やや軟らかめ・やや軽め」表記のため、一時FlexをFlexibleからMediumに訂正したが、ユーザー指示によりファンポートのWEBカタログ・マトリクス表での配置を優先し、Flexibleに戻した。フレーム素材は無印AxForce 80と同一(M40X+ULTRA高弾性カーボンファイバー)である点も確認できた。",
+    "balance_note": "メーカー公式(liningtw.com)および海外代理店サイトでは「頭重」との定性的記述で一致しているが、バランスポイントの具体的な数値(mm)はLightモデル専用としては信頼できる情報源から確認できなかった。中国語圏のレビュー等で言及される300〜304mm前後の数値はベースモデル「AxForce 80」のものであり、シャフト構造が異なるLightモデルにそのまま適用できるか未確認のため、本データでは不明としている。日本正規代理店Funportでは4U(約80〜84g)・5U(約75〜79g)ともグリップサイズG6で販売されており、重量帯はほぼ一致。Li-Ning公式中国カタログ(2026SS)の「打感特性」では4U「やや軟らかめ・適中」、5U「やや軟らかめ・やや軽め」表記のため、一時FlexをFlexibleからMediumに訂正したが、ユーザー指示によりファンポートのWEBカタログ・マトリクス表での配置を優先し、Flexibleに戻した。フレーム素材は無印AxForce 80と同一(M40X+ULTRA高弾性カーボンファイバー)である点も確認できた。 その後、型番P-AYPV035-4Vを明記するLi-Ning Việt NamとBadminton Torontoが4U 302mmで一致したため登録したが、重量帯表記(84〜86g)がFunportの80〜84gと少しずれるため推定値扱いとする。5U 304mmは型番表記のない小売スペック由来で根拠は一段弱い。",
     "variants": [
-      { "weight_class": "4U", "weight_g": 82, "weight_confidence": "measured", "grip_size": "G6", "shaft_diameter_mm": 6.6, "grip_length_mm": 200, "balance_point_mm": null, "balance_confidence": "unknown", "balance_specific_to_class": false },
-      { "weight_class": "5U", "weight_g": 77, "weight_confidence": "measured", "grip_size": "G6", "balance_point_mm": null, "balance_confidence": "unknown", "balance_specific_to_class": false }
+      { "weight_class": "4U", "weight_g": 82, "weight_confidence": "measured", "grip_size": "G6", "shaft_diameter_mm": 6.6, "grip_length_mm": 200, "balance_point_mm": 302, "balance_confidence": "estimated", "balance_specific_to_class": true },
+      { "weight_class": "5U", "weight_g": 77, "weight_confidence": "measured", "grip_size": "G6", "balance_point_mm": 304, "balance_confidence": "estimated", "balance_specific_to_class": true }
     ],
     "review_summary_ja": "AxForce 80 Lightは2025年発売の新モデルで、王适娴(ワン・シーシェン)やポーンパウィー・チョーチュワンらが使用する軽量オフェンス系ラケットとして紹介されている。海外レビューでは軽量ながら頭重バランスによりパワーを維持しつつ、6.6mm極細シャフトのおかげでスイングスピードと取り回しの良さを両立していると評価されている。フレックスは公式表記で「やや柔らかめ」とされ、シャフトのしなりを活かした高い反発性能とラケットワークの速さが特徴とされる。無印AxForce80と同じフレーム素材(M40X+ULTRA高弾性カーボンファイバー)を採用しながら、シャフト構成にT1100を加えてしなりの質を変えることで、より軽い力でもヘッドスピードを出しやすいようチューニングされているとみられる。4U・5Uという軽量クラスのみの展開のため、体力面でパワー系の上位モデルを振り切れないが、攻撃的なプレースタイルを維持したいプレーヤーの受け皿としても位置づけられる。主に、パワーを犠牲にせずに素早いラケット操作を求めるダブルスプレーヤーやオールラウンドの上級者向けとして位置づけられている。スペック(Flexible・ヘッドヘビー・4U/5U)と価格帯(約¥29,700)を総合すると、ヨネックスでは価格差¥7,020のAstrox 66(約¥22,680)がフレックス(Flexible)・バランス(ヘッドヘビー)ともに一致する最も近い性格のラケットと言えるが、Astrox66は現在ヨネックス公式ラインナップから外れており(生産終了の可能性)、正確なバランスポイント(mm)も非公表のため、厳密な数値比較はできない点に留意。現行ラインナップ内で近いのはAstrox 77 Tour(約¥28,600)で、フレックスはやや硬めのMedium区分になる。",
     "sources": [
@@ -514,7 +514,9 @@
       "https://www.shopnings.com/li-ning-axforce-80-light-badminton-racket/",
       "https://joybadminton.com/products/li-ning-axforce-80-light-white-blue-4ug6",
       "https://tp-sports.com.au/products/li-ning-axforce-80-light-4u-badminton-racket",
-      "https://badmintontoronto.com/product/badminton-racket-axforce-80-4u-white/"
+      "https://badmintontoronto.com/product/badminton-racket-axforce-80-4u-white/",
+      "https://liningvietnam.com.vn/blogs/review-vot-cau-long/review-vot-cau-long-li-ning-axforce-80-light-4u-nhe-tay-nang-dau-thien-cong",
+      "https://shopbadmintononline.com/badminton-racket-axforce-80-5u-white-p-3986.html"
     ]
   },
   {
@@ -781,15 +783,16 @@
     "price_jpy_approx": 27500,
     "price_tax_verified": false,
     "price_note": "国内の税込表示を確認できていない目安の価格。",
-    "balance_note": "実測または公式スペックシートでのバランスポイント(mm)は情報源から確認できなかった。中国の通販サイト・記事は素材構成や中羽在線での評価(8.9点)には言及するが、具体的な数値バランスポイントの記載がなく、複数ソースで整合する数値が得られなかったためnullとしている。Li-Ning公式中国カタログ(2026SS)の「战戟7000青玉蓝霞光紫」ページでは中国国内で4U/5Uの2クラス展開(素材はフレーム・シャフトともMED/ULTRA高弾性カーボンファイバーとシンプルな構成)であることを確認。打感特性は4U「適中・適中」でMedium区分と一致。",
+    "balance_note": "実測または公式スペックシートでのバランスポイント(mm)は情報源から確認できなかった。中国の通販サイト・記事は素材構成や中羽在線での評価(8.9点)には言及するが、具体的な数値バランスポイントの記載がなく、複数ソースで整合する数値が得られなかったためnullとしている。Li-Ning公式中国カタログ(2026SS)の「战戟7000青玉蓝霞光紫」ページでは中国国内で4U/5Uの2クラス展開(素材はフレーム・シャフトともMED/ULTRA高弾性カーボンファイバーとシンプルな構成)であることを確認。打感特性は4U「適中・適中」でMedium区分と一致。 ベトナム小売のスペック表(型番表記なし)では295±2mmのため、中央値295mmを推定値として登録した。",
     "variants": [
-      { "weight_class": "4U", "weight_g": 82, "weight_confidence": "estimated", "grip_size": "G5", "shaft_diameter_mm": 6.8, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": null, "balance_confidence": "unknown", "balance_specific_to_class": false }
+      { "weight_class": "4U", "weight_g": 82, "weight_confidence": "estimated", "grip_size": "G5", "shaft_diameter_mm": 6.8, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 295, "balance_confidence": "estimated", "balance_specific_to_class": true }
     ],
     "review_summary_ja": "戦戟(Halbertec)7000の後継モデルで、フレームにULTRA+MED高弾性カーボン、中杆に高密度制振材を加えたULTRAカーボンを採用し、初代より打感がクリアで操作がより繊細になったとされる。中羽在線でのユーザー評価は8.9点と高く、攻守バランスの取れたコントロール型ラケットとして紹介されている。上位機種・戦戟8000の中杆技術を一部踏襲しつつ価格を抑えた「価格対性能比に優れる中位機」という位置付けで語られることが多い。素材構成は初代7000よりもシンプルにまとめられており、フレーム・シャフトともMED/ULTRA高弾性カーボンファイバーという扱いやすい組み合わせで、コストを抑えつつも戦戟シリーズらしいコントロール性能を引き継いでいるとされる。日本では4U(グリップG5)限定展開のため選択の幅は狭いが、価格とコントロール性能のバランスを重視するプレーヤーには有力な選択肢となる。ただし独自に実測された重量・バランスポイントを報告するソースは見つからなかった。スペック(Even Balance・Medium)と価格帯(約¥27,500)を総合すると、ヨネックスでは価格帯が一致するArcsaber 7 Tourが近い性格のラケットと言える。",
     "sources": [
       "https://www.badmintoncn.com/eqm.php?a=view&eid=24658&mag_hide_progress=1",
       "https://www.dku51.com/goods-5144.html",
-      "https://www.dku51.com/article-15121.html"
+      "https://www.dku51.com/article-15121.html",
+      "https://votcaulongshop.vn/vot-cau-long-lining-halbertec-7000-ii-chinh-hang"
     ]
   },
   {
@@ -1757,16 +1760,17 @@
     "string_tension_lbs": "19-27 lbs (4U)",
     "price_jpy_approx": 22680,
     "price_note": "発売時の希望小売価格21,000円+税を、当時の税率8%で税込にした額(2018年のヨネックス発表)。税率10%では23,100円。",
-    "balance_note": "ヨネックス公式は「ヘッドヘビー」とのみ表記し、mm単位のバランスポイント値は公表・確認できなかった。独立レビューでは「ほぼイーブンに近いヘッドヘビー」と評されており、感覚的な評価にとどまる。",
+    "balance_note": "ヨネックス公式は「ヘッドヘビー」とのみ表記し、mm単位のバランスポイント値は公表・確認できなかった。独立レビューでは「ほぼイーブンに近いヘッドヘビー」と評されており、感覚的な評価にとどまる。 Badminton Houseの実測サンプルでは302mm(実測重量87.3gと公称より重く、計測条件不明のため推定値扱い)。",
     "variants": [
-      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": "G5/G6", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": null, "balance_confidence": "unknown", "balance_specific_to_class": false }
+      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": "G5/G6", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 302, "balance_confidence": "estimated", "balance_specific_to_class": true }
     ],
     "review_summary_ja": "アストロクス66は2018年発売のレディース・初中級者向けモデルで、Tough G Fiber素材とやわらかめのシャフトにより、クリアやロブを楽に奥まで飛ばせる柔らかい打球感が特徴。ヘッドバランスはヘッドヘビーながら「ほぼイーブンに近い」と評されるほど軽快に振れ、振り抜きやすさとコントロール性を両立している。軽い力でスマッシュにスピードを乗せられるため、非力な初心者や女性プレーヤーに特に向いているとされる。グラスファイバーとカーボンナノチューブを複合したTough G Fiberをフレームに採用することで、軽量設計でありながら耐久性と適度な反発力を確保しているとされ、価格帯の割に長く使えるコストパフォーマンスの良さも評価されている。フレームのみでの販売となっており、グリップとガットは別途用意する必要がある点には注意が必要である。リーニンでは、AxForce 80 Light(約¥29,700・Flexible・ヘッドヘビー、価格差¥7,020)・AxForce 60(約¥26,400・Flexible・ヘッドヘビー、価格差¥3,720)が近い性格のラケットとして挙げられる。",
     "sources": [
       "https://www.yonex.co.jp/badminton/news/2018/01/1801161730.html",
       "https://www.yonex.com/news/astrox-66-easy-returns-and-deep-lifts/",
       "https://machida-badminton.com/astrox66/",
-      "https://fliphtml5.com/tocjo/qrpj/2022_Yonex_Badminton_Catalogue_View_SR/ (2022 Yonexカタログ複製) (全長10mm longer表記)"
+      "https://fliphtml5.com/tocjo/qrpj/2022_Yonex_Badminton_Catalogue_View_SR/ (2022 Yonexカタログ複製) (全長10mm longer表記)",
+      "https://badmintonhouse.ca/blogs/news/yonex-astrox-66-review"
     ]
   },
   {
@@ -1939,16 +1943,17 @@
     "frame_material": "カーボン(HMグラファイト)+VDM+タングステン",
     "string_tension_lbs": "20-28 lbs",
     "price_jpy_approx": 27500,
-    "balance_note": "公式サイトはいずれも「ヘッドヘビー」という定性的表現のみを記載し、具体的なバランスポイント数値は非公開。従来のアストロクスよりややマイルドな重心という認識が複数ソースで一致しているが、mm単位の実測値は確認できなかった。",
+    "balance_note": "公式サイトはいずれも「ヘッドヘビー」という定性的表現のみを記載し、具体的なバランスポイント数値は非公開。従来のアストロクスよりややマイルドな重心という認識が複数ソースで一致しているが、mm単位の実測値は確認できなかった。 IntoBadmintonの空フレーム実測(4U/G5、81g)では305mmのため、この実測値を登録した。",
     "variants": [
-      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": "G5", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": null, "balance_confidence": "unknown", "balance_specific_to_class": false }
+      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": "G5", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 305, "balance_confidence": "measured", "balance_specific_to_class": true }
     ],
     "review_summary_ja": "アストロクス ネクステージは中級者以上を対象とした、パワーと快適な打球感の両立を狙ったモデル。VDM(振動吸収メッシュ)により従来のアストロクスよりマイルドな打球感になっているとされ、シャフトはミディアムで、球持ちの良さからレシーブがしやすいと複数のレビューで評価されている。ヘッドヘビーながら角度のあるスマッシュや、遠心力を活かしたクリア・ロブも打ちやすいとされ、アタックとレシーブのバランスを求めるシングルスプレーヤーに向くという評価が多い。海外では2023年発売、日本では2024年12月下旬発売と地域によって展開時期が異なり、Astroxシリーズとしては比較的新しい設計思想を取り入れたモデルとされる。従来のアストロクスがパワー重視で硬めの打球感になりがちだったのに対し、ネクステージは振動吸収性を高めることで長時間プレーしても疲れにくい快適性を重視した方向性を打ち出している。リーニンの登録ラケットには明確に対応する機種がないが、あえて選ぶならAxForce 70(約¥27,500・Medium・ヘッドヘビー)が比較対象になる。違いとして、フレックスは同じMedium、バランスは同じヘッドヘビー、価格は同じ。",
     "sources": [
       "https://yonexshop.jp/item/detail/1_1_AXNT_1/",
       "https://www.yonex.com/axnt",
       "https://us.yonex.com/products/astrox-nextage",
-      "https://badminton-coach.co.uk/17128/yonex-astrox-nextage-badminton-racket-review-video/"
+      "https://badminton-coach.co.uk/17128/yonex-astrox-nextage-badminton-racket-review-video/",
+      "https://intobadminton.com/review/yonex-astrox-nextage-review/"
     ]
   },
   {
