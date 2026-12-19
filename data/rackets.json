@@ -275,20 +275,21 @@
     "head_balance": "Head Heavy",
     "flex": "Extra Stiff",
     "shaft_material": "M46+T1100+ULTRA高弾性カーボンファイバー、6.2mm極細シャフト(Funport表記「バイオニック・フレキシブルシャフト」)",
-    "frame_material": "M46+T1100+ULTRA高弾性カーボンファイバー(Funport表記)、HDF衝撃吸収システム(ハイブリッド制振素材)、FRTP TECH・スタビライズドウイング",
+    "frame_material": "M40X+ULTRA高弾性カーボンファイバー+高分子蓄力制振材(中国公式カタログ表記。Funportの表記はM46+T1100+ULTRA)、HDF衝撃吸収システム(ハイブリッド制振素材)、FRTP TECH・スタビライズドウイング",
     "string_tension_lbs": "4U ≤30 lbs",
     "price_jpy_approx": 33000,
     "price_note": "国内代理店Funportの商品ページの税込価格(4U5)。台湾の予告価格NT$9,200からの換算(約44,000円)より大幅に低く、AxForce 100 IIおよびAxForce 100の日本定価と同額。",
-    "balance_note": "展開重量クラスは4Uのみ(G5)。国内代理店Funportの商品ページでも規格は4U5(4U・G5)のみで、「約83g」と記載されている(Funportは「AXFORCE 100 II MAX」の名称で掲載)。予告投稿(ユーザー提供のスクリーンショット)の打感特性は「硬●重」、海外販売店(TriplePointSports)も「Stiff, Heavy」・攻撃型(Offensive)と記載しているため、Flexは4段階で最も硬い「Extra Stiff」に分類した。全長675mm、シャフト径6.2mmは海外販売店の記載。重量は上記Funportの概数約83gを採用(estimated)。バランスポイント(mm)はFunportを含むどの情報源にも記載がなく(Funportはヘッドヘビー・攻撃型とのみ記載)、推定の根拠となる数値もないため未登録(スイングウェイト図には表示されない)。正式なスペック表が確認でき次第追記する。第三者によるレビューはまだ存在しない。 展示会での試打レビュー(個人アカウントのInstagram投稿、ユーザー提供)では、「とにかく重い」「現行のAXFORCE 100より若干振り抜きが悪い」と評されており、スイングウェイトは現行AXFORCE 100(4U 約35.9)より重いことが示唆されるが、数値の記載はないため重量・バランスは引き続き未登録とした。打感は「全体的に硬すぎず柔らかすぎず」の調整とされ、予告投稿の「硬●重」を基にしたExtra Stiff分類との差は個人の主観的な印象の範囲と考え、分類は変更していない。 Funportの商品ページの硬さは「STIFF(硬め)」と記載されているが、予告投稿の「硬●重」と、AxForce 100系を最硬グループとする公式マトリクス図での扱いを踏まえ、Flexは「Extra Stiff」のままとした。フレーム素材は、予告投稿・海外販売店の「M40X+ULTRA」表記と異なり、Funportではフレーム・シャフトともM46+T1100+ULTRA高弾性カーボンとされているため、国内代理店の表記を優先した。日本バドミントン協会審査合格品。",
+    "balance_note": "展開重量クラスは4Uのみ(G5)。国内代理店Funportの商品ページでも規格は4U5(4U・G5)のみで、「約83g」と記載されている(Funportは「AXFORCE 100 II MAX」の名称で掲載)。予告投稿(ユーザー提供のスクリーンショット)の打感特性は「硬●重」、海外販売店(TriplePointSports)も「Stiff, Heavy」・攻撃型(Offensive)と記載しているため、Flexは4段階で最も硬い「Extra Stiff」に分類した。全長675mm、シャフト径6.2mmは海外販売店の記載。重量は上記Funportの概数約83gを採用(estimated)。バランスポイント(mm)はFunportを含むどの情報源にも記載がなく(Funportはヘッドヘビー・攻撃型とのみ記載)、推定の根拠となる数値もないため未登録(スイングウェイト図には表示されない)。正式なスペック表が確認でき次第追記する。第三者によるレビューはまだ存在しない。 展示会での試打レビュー(個人アカウントのInstagram投稿、ユーザー提供)では、「とにかく重い」「現行のAXFORCE 100より若干振り抜きが悪い」と評されており、スイングウェイトは現行AXFORCE 100(4U 約35.9)より重いことが示唆されるが、数値の記載はないため重量・バランスは引き続き未登録とした。打感は「全体的に硬すぎず柔らかすぎず」の調整とされ、予告投稿の「硬●重」を基にしたExtra Stiff分類との差は個人の主観的な印象の範囲と考え、分類は変更していない。 Funportの商品ページの硬さは「STIFF(硬め)」と記載されているが、予告投稿の「硬●重」と、AxForce 100系を最硬グループとする公式マトリクス図での扱いを踏まえ、Flexは「Extra Stiff」のままとした。フレーム素材は、公式中国語版カタログ2026の「M40X+ULTRA高弾性カーボン+高分子蓄力制振材」を採用した(国内代理店Funportはフレーム・シャフトともM46+T1100+ULTRAと表記)。日本バドミントン協会審査合格品。",
     "variants": [
       { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": "G5", "shaft_diameter_mm": 6.2, "overall_length_mm": 675, "balance_point_mm": null, "balance_confidence": "unknown", "balance_specific_to_class": false }
     ],
-    "review_summary_ja": "AxForce 100 MAXは2026年8月末にLi-Ning公式Instagram(@uf.lining)が予告したAxForce 100系の最上位クラスのモデルで、4U(G5)のみの展開。公式の煽り文句は「暴力進攻天花板(暴力的な攻撃力の頂点)」「出球乾脆、殺球下圧慣性更強(球離れが良く、スマッシュの押し込む慣性がより強い)」で、打感特性は「硬●重」と最も硬く重い側に位置づけられている。海外販売店は、上級者・プロの攻撃型プレーヤー向けで、後衛からの強打とスピード展開での安定感を重視する設計と説明している。海外販売店はフレームをM40X+ULTRA高弾性カーボンに高分子蓄力制振材(POLYMER ENERGY)、シャフトをM46+T1100+ULTRA高弾性カーボンの6.2mm極細シャフトとし、複合素材(COMPOSITE POWER)によりインパクトにパワーを集中させるとしているが、国内代理店Funportではフレーム・シャフトともM46+T1100+ULTRA高弾性カーボンの表記で、6.2mmの「バイオニック・フレキシブルシャフト」、フレーム内部のハイブリッド制振素材によるHDF衝撃吸収システム(微振動をカットして腕への負担を軽減)、FRTP TECHとスタビライズドウイングによるフレームの復元・面のブレ抑制が特徴とされている。リーニンの展示会で試打した個人アカウントのレビュー(Instagram、ユーザー提供)では、印象は一言で「リーニン版アストロクス99プロ」で、とにかく重く、スマッシュのパワーと角度は一級品と評されている。AXFORCE 90 NEWと同じポリマーエナジーにより体への負担が小さく、スマッシュを連打してもパワフルさを維持しやすいほか、どのショットも伸びがありパワー伝達に優れるという。全体的に硬すぎず柔らかすぎない調整で、パワー系ラケットとしては癖が強くない一方、重いためレシーブでは振り遅れが気になり、現行AXFORCE 100より若干振り抜きが悪くなっていると指摘されており、スマッシュ特化型と総括されている。個人の試打印象であり、日本入荷については同投稿でも未定とされている。Funportでは「AXFORCE 100 II MAX」の名称で4U・G5(約83g、全長675mm、税込¥33,000、日本バドミントン協会審査合格品)が掲載され、硬さは「STIFF」、ヘッドヘビーの攻撃型で、ハードヒッター向けのトップエンド攻撃モデルと紹介されている。バランスポイント(mm)は未公表のため、情報は予告投稿・販売店の説明・上記の試打印象に限られる。スペック(Extra Stiff・ヘッドヘビー)から判断すると、ヨネックスではシリーズ最硬のAstrox 100ZZ(約¥38,500、価格差¥5,500)が最も近い性格のモデルになると見込まれる(バランス未公表のため暫定的な比較)。なお試打者が挙げた「アストロクス99プロ」との近さは、あくまで試打者の体感による参考情報である。",
+    "review_summary_ja": "AxForce 100 MAXは2026年8月末にLi-Ning公式Instagram(@uf.lining)が予告したAxForce 100系の最上位クラスのモデルで、4U(G5)のみの展開。公式の煽り文句は「暴力進攻天花板(暴力的な攻撃力の頂点)」「出球乾脆、殺球下圧慣性更強(球離れが良く、スマッシュの押し込む慣性がより強い)」で、打感特性は「硬●重」と最も硬く重い側に位置づけられている。海外販売店は、上級者・プロの攻撃型プレーヤー向けで、後衛からの強打とスピード展開での安定感を重視する設計と説明している。公式中国語版カタログ2026では、フレームがM40X+ULTRA高弾性カーボンに高分子蓄力制振材、シャフトがM46+T1100+ULTRA高弾性カーボンとされる(国内代理店Funportはフレームもシャフトと同じM46+T1100+ULTRAと表記)。シャフトは6.2mmの極細仕様で、Funportは「バイオニック・フレキシブルシャフト」と呼んでいる。リーニンの展示会で試打した個人アカウントのレビュー(Instagram、ユーザー提供)では、印象は一言で「リーニン版アストロクス99プロ」で、とにかく重く、スマッシュのパワーと角度は一級品と評されている。AXFORCE 90 NEWと同じポリマーエナジーにより体への負担が小さく、スマッシュを連打してもパワフルさを維持しやすいほか、どのショットも伸びがありパワー伝達に優れるという。全体的に硬すぎず柔らかすぎない調整で、パワー系ラケットとしては癖が強くない一方、重いためレシーブでは振り遅れが気になり、現行AXFORCE 100より若干振り抜きが悪くなっていると指摘されており、スマッシュ特化型と総括されている。個人の試打印象であり、日本入荷については同投稿でも未定とされている。Funportでは「AXFORCE 100 II MAX」の名称で4U・G5(約83g、全長675mm、税込¥33,000、日本バドミントン協会審査合格品)が掲載され、硬さは「STIFF」、ヘッドヘビーの攻撃型で、ハードヒッター向けのトップエンド攻撃モデルと紹介されている。バランスポイント(mm)は未公表のため、情報は予告投稿・販売店の説明・上記の試打印象に限られる。スペック(Extra Stiff・ヘッドヘビー)から判断すると、ヨネックスではシリーズ最硬のAstrox 100ZZ(約¥38,500、価格差¥5,500)が最も近い性格のモデルになると見込まれる(バランス未公表のため暫定的な比較)。なお試打者が挙げた「アストロクス99プロ」との近さは、あくまで試打者の体感による参考情報である。",
     "sources": [
       "https://www.instagram.com/uf.lining/ (2026年8月29日投稿、ユーザー提供のスクリーンショットより)",
       "https://triplepointsports.com/products/li-ning-axforce-100-max-badminton-racket",
       "https://www.instagram.com/p/DWBq82yk2Y_/ (個人アカウント yusukeshibasaki の展示会試打レビュー投稿、ユーザー提供)",
-      "https://order.funport.co.jp/view/item/000000001932"
+      "https://order.funport.co.jp/view/item/000000001932",
+      "Li-Ning公式中国語版カタログ2026 ラケット掲載ページ(2026badmintonffgear-5-37.pdf、ユーザー提供)"
     ]
   },
   {
@@ -466,7 +467,7 @@
     "release_year": "2026",
     "head_balance": "Head Heavy",
     "flex": "Medium",
-    "shaft_material": "M46+ULTRA高弾性カーボンファイバー、6.6mmスリムシャフト(内部充填素材で振動を抑える、Funport表記)+高密度制振材",
+    "shaft_material": "ULTRA高弾性カーボンファイバー(中国公式カタログ表記。Funportの表記はM46+ULTRA)、6.6mmスリムシャフト(内部充填素材で振動を抑える、Funport表記)+高密度制振材",
     "frame_material": "M46+T1100+ULTRA高弾性カーボンファイバー+高弾性高分子素材(Funport表記)・高分子蓄力制振材",
     "string_tension_lbs": "3U ≤31 lbs / 4U ≤30 lbs",
     "price_jpy_approx": 29700,
@@ -476,12 +477,13 @@
       { "weight_class": "3U", "weight_g": 88, "weight_confidence": "estimated", "grip_size": "G5", "shaft_diameter_mm": 6.6, "overall_length_mm": 675, "balance_point_mm": 305, "balance_confidence": "estimated", "balance_specific_to_class": false },
       { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": "G5/G6", "shaft_diameter_mm": 6.6, "overall_length_mm": 675, "balance_point_mm": 307, "balance_confidence": "estimated", "balance_specific_to_class": false }
     ],
-    "review_summary_ja": "AxForce 80 IIは2026年8月に海外で発売された、初代AxForce 80(2021年、渡辺勇大選手使用モデル)の正統後継。Li-Ning公式Instagram(@uf.lining)は「進化升級、経典永駐(進化してアップグレードしつつ、クラシックは受け継がれる)」と紹介し、撃球感はいずれのクラスも「適中」、揮重は3U「稍重」・4U「適中」と、扱いやすいバランス型にまとめられている。海外販売店は「Enter the Evolution」を掲げ、高剛性の抗ねじれボックスフレーム、嵩上げして薄肉化したフレームトップ、スイートスポットの拡大と安定したフレーム、重心(バランスポイント)を上げてスマッシュの慣性を高めた設計、エネルギーを素早く返すシャフトを特徴として挙げている。素材は、国内代理店Funportの掲載ではフレームがM46+T1100+ULTRA高弾性カーボンに高弾性高分子素材、シャフトがM46+ULTRA高弾性カーボンの6.6mmスリムシャフト(内部充填素材で振動を抑える)とされ、初代よりも新しい素材・制振材世代へアップデートされている。フレーム頂部には連動グロメット設計を採用し、重心の最適化とフレームのたわみの増幅で振り抜きとスマッシュ威力を高めるとされ、スイートスポットの拡大もうたわれている。日本では3U・4Uの2クラス展開の予定で、初代の3U/4U/5Uの3クラス展開から5Uが外れる(ユーザー提供情報)。Funportの商品ページには現時点で3U(G5、平均約88g、全長675mm、税込¥29,700、日本バドミントン協会審査合格品)のみが掲載され、硬さは「やや硬め(Stiff-Medium)」、バランスはヘッドヘビー、推奨テンションは3Uが20〜31lbs。同ページは「攻撃を極める、革新の進化。次世代フラッグシップ攻撃型ラケット」と紹介し、重いスマッシュで相手のレシーブを崩したいパワー型(3U)、ヘッドヘビーでも振り抜きや操作性を重視する人、フレームのブレを抑えた面安定性を求める競技者を推奨している。発売直後のため独立したレビューはまだ少なく、情報は予告投稿・販売店の説明・展示会での個人の試打印象に限られる。リーニンの展示会で試打した個人アカウントのレビュー(Instagram、ユーザー提供)では「使いやすすぎる」と評価され、基本的なバランスとシャフトの硬さは現行AXFORCE 80と同程度ながら、AXFORCE 90 NEWと同じポリマーエナジーに加えてフレームトップへの連結グロメットが採用された結果、パワー伝達が格段に良くなったとされる。現行の80はフレームの硬さを感じるが、80 IIは硬さを感じにくく、スマッシュやドライブにキレが増して鋭い攻撃系ショットを打ちやすい一方、女性プレーヤーからも反発力と操作性が使いやすいとの声があったという。また現行80とはフレームの特徴が全く違い、面の安定のさせ方が異なるとされ、「現行80=筋力で安定させる」「80 II=テクニックで安定させる」という日本人好みの仕上がりと評されている。個人の試打印象であり、試打個体のサイズは不明(4Uか5Uと推測)で、日本入荷についても同投稿では未定とされている。試打者はヨネックスのAstrox 88S Proと88D Proの中間ぐらいの使い方ができる印象としており、初代AxForce 80がヘッドヘビー・Mediumフレックスのオールラウンド攻撃型だった経緯を踏まえると、ヨネックスでは同じく扱いやすさと攻撃力を両立させたAstrox 77 Pro(約¥34,100)にも近いコンセプトの後継になると見込まれる(価格は日本の販売価格¥29,700で、バランス・4U重量は推定値のため暫定的な比較)。",
+    "review_summary_ja": "AxForce 80 IIは2026年8月に海外で発売された、初代AxForce 80(2021年、渡辺勇大選手使用モデル)の正統後継。Li-Ning公式Instagram(@uf.lining)は「進化升級、経典永駐(進化してアップグレードしつつ、クラシックは受け継がれる)」と紹介し、撃球感はいずれのクラスも「適中」、揮重は3U「稍重」・4U「適中」と、扱いやすいバランス型にまとめられている。海外販売店は「Enter the Evolution」を掲げ、高剛性の抗ねじれボックスフレーム、嵩上げして薄肉化したフレームトップ、スイートスポットの拡大と安定したフレーム、重心(バランスポイント)を上げてスマッシュの慣性を高めた設計、エネルギーを素早く返すシャフトを特徴として挙げている。素材は公式中国語版カタログ2026で、フレームがM46+T1100+ULTRA高弾性カーボンに高分子蓄力制振材、シャフトがULTRA高弾性カーボンに高密度制振材とされ(国内代理店Funportはシャフトを M46+ULTRAと表記)、初代よりも新しい素材・制振材世代へアップデートされている。フレーム頂部には連動グロメット設計を採用し、重心の最適化とフレームのたわみの増幅で振り抜きとスマッシュ威力を高めるとされ、スイートスポットの拡大もうたわれている。日本では3U・4Uの2クラス展開の予定で、初代の3U/4U/5Uの3クラス展開から5Uが外れる(ユーザー提供情報)。Funportの商品ページには現時点で3U(G5、平均約88g、全長675mm、税込¥29,700、日本バドミントン協会審査合格品)のみが掲載され、硬さは「やや硬め(Stiff-Medium)」、バランスはヘッドヘビー、推奨テンションは3Uが20〜31lbs。同ページは「攻撃を極める、革新の進化。次世代フラッグシップ攻撃型ラケット」と紹介し、重いスマッシュで相手のレシーブを崩したいパワー型(3U)、ヘッドヘビーでも振り抜きや操作性を重視する人、フレームのブレを抑えた面安定性を求める競技者を推奨している。発売直後のため独立したレビューはまだ少なく、情報は予告投稿・販売店の説明・展示会での個人の試打印象に限られる。リーニンの展示会で試打した個人アカウントのレビュー(Instagram、ユーザー提供)では「使いやすすぎる」と評価され、基本的なバランスとシャフトの硬さは現行AXFORCE 80と同程度ながら、AXFORCE 90 NEWと同じポリマーエナジーに加えてフレームトップへの連結グロメットが採用された結果、パワー伝達が格段に良くなったとされる。現行の80はフレームの硬さを感じるが、80 IIは硬さを感じにくく、スマッシュやドライブにキレが増して鋭い攻撃系ショットを打ちやすい一方、女性プレーヤーからも反発力と操作性が使いやすいとの声があったという。また現行80とはフレームの特徴が全く違い、面の安定のさせ方が異なるとされ、「現行80=筋力で安定させる」「80 II=テクニックで安定させる」という日本人好みの仕上がりと評されている。個人の試打印象であり、試打個体のサイズは不明(4Uか5Uと推測)で、日本入荷についても同投稿では未定とされている。試打者はヨネックスのAstrox 88S Proと88D Proの中間ぐらいの使い方ができる印象としており、初代AxForce 80がヘッドヘビー・Mediumフレックスのオールラウンド攻撃型だった経緯を踏まえると、ヨネックスでは同じく扱いやすさと攻撃力を両立させたAstrox 77 Pro(約¥34,100)にも近いコンセプトの後継になると見込まれる(価格は日本の販売価格¥29,700で、バランス・4U重量は推定値のため暫定的な比較)。",
     "sources": [
       "https://www.instagram.com/uf.lining/ (2026年8月21日投稿、ユーザー提供のスクリーンショットより)",
       "https://www.shopnings.com/li-ning-axforce-80-ii-badminton-racket/",
       "https://www.instagram.com/p/DWBqZh3k80q/ (個人アカウント yusukeshibasaki の展示会試打レビュー投稿、ユーザー提供)",
-      "https://order.funport.co.jp/view/item/000000001938"
+      "https://order.funport.co.jp/view/item/000000001938",
+      "Li-Ning公式中国語版カタログ2026 ラケット掲載ページ(2026badmintonffgear-5-37.pdf、ユーザー提供)"
     ]
   },
   {
@@ -504,8 +506,8 @@
     "price_note": "国内の税込表示を確認できていない目安の価格。",
     "balance_note": "メーカー公式(liningtw.com)および海外代理店サイトでは「頭重」との定性的記述で一致しているが、バランスポイントの具体的な数値(mm)はLightモデル専用としては信頼できる情報源から確認できなかった。中国語圏のレビュー等で言及される300〜304mm前後の数値はベースモデル「AxForce 80」のものであり、シャフト構造が異なるLightモデルにそのまま適用できるか未確認のため、本データでは不明としている。日本正規代理店Funportでは4U(約80〜84g)・5U(約75〜79g)ともグリップサイズG6で販売されており、重量帯はほぼ一致。Li-Ning公式中国カタログ(2026SS)の「打感特性」では4U「やや軟らかめ・適中」、5U「やや軟らかめ・やや軽め」表記のため、一時FlexをFlexibleからMediumに訂正したが、ユーザー指示によりファンポートのWEBカタログ・マトリクス表での配置を優先し、Flexibleに戻した。フレーム素材は無印AxForce 80と同一(M40X+ULTRA高弾性カーボンファイバー)である点も確認できた。 その後、型番P-AYPV035-4Vを明記するLi-Ning Việt NamとBadminton Torontoが4U 302mmで一致したため登録したが、重量帯表記(84〜86g)がFunportの80〜84gと少しずれるため推定値扱いとする。5U 304mmは型番表記のない小売スペック由来で根拠は一段弱い。",
     "variants": [
-      { "weight_class": "4U", "weight_g": 82, "weight_confidence": "measured", "grip_size": "G6", "shaft_diameter_mm": 6.6, "grip_length_mm": 200, "balance_point_mm": 302, "balance_confidence": "estimated", "balance_specific_to_class": true },
-      { "weight_class": "5U", "weight_g": 77, "weight_confidence": "measured", "grip_size": "G6", "balance_point_mm": 304, "balance_confidence": "estimated", "balance_specific_to_class": true }
+      { "weight_class": "4U", "weight_g": 82, "weight_confidence": "measured", "grip_size": "G6", "overall_length_mm": 675, "shaft_diameter_mm": 6.6, "grip_length_mm": 200, "balance_point_mm": 302, "balance_confidence": "estimated", "balance_specific_to_class": true },
+      { "weight_class": "5U", "weight_g": 77, "weight_confidence": "measured", "grip_size": "G6", "shaft_diameter_mm": 6.6, "overall_length_mm": 675, "balance_point_mm": 304, "balance_confidence": "estimated", "balance_specific_to_class": true }
     ],
     "review_summary_ja": "AxForce 80 Lightは2025年発売の新モデルで、王适娴(ワン・シーシェン)やポーンパウィー・チョーチュワンらが使用する軽量オフェンス系ラケットとして紹介されている。海外レビューでは軽量ながら頭重バランスによりパワーを維持しつつ、6.6mm極細シャフトのおかげでスイングスピードと取り回しの良さを両立していると評価されている。フレックスは公式表記で「やや柔らかめ」とされ、シャフトのしなりを活かした高い反発性能とラケットワークの速さが特徴とされる。無印AxForce80と同じフレーム素材(M40X+ULTRA高弾性カーボンファイバー)を採用しながら、シャフト構成にT1100を加えてしなりの質を変えることで、より軽い力でもヘッドスピードを出しやすいようチューニングされているとみられる。4U・5Uという軽量クラスのみの展開のため、体力面でパワー系の上位モデルを振り切れないが、攻撃的なプレースタイルを維持したいプレーヤーの受け皿としても位置づけられる。主に、パワーを犠牲にせずに素早いラケット操作を求めるダブルスプレーヤーやオールラウンドの上級者向けとして位置づけられている。スペック(Flexible・ヘッドヘビー・4U/5U)と価格帯(約¥29,700)を総合すると、ヨネックスでは価格差¥7,020のAstrox 66(約¥22,680)がフレックス(Flexible)・バランス(ヘッドヘビー)ともに一致する最も近い性格のラケットと言えるが、Astrox66は現在ヨネックス公式ラインナップから外れており(生産終了の可能性)、正確なバランスポイント(mm)も非公表のため、厳密な数値比較はできない点に留意。現行ラインナップ内で近いのはAstrox 77 Tour(約¥28,600)で、フレックスはやや硬めのMedium区分になる。",
     "sources": [
@@ -516,7 +518,8 @@
       "https://tp-sports.com.au/products/li-ning-axforce-80-light-4u-badminton-racket",
       "https://badmintontoronto.com/product/badminton-racket-axforce-80-4u-white/",
       "https://liningvietnam.com.vn/blogs/review-vot-cau-long/review-vot-cau-long-li-ning-axforce-80-light-4u-nhe-tay-nang-dau-thien-cong",
-      "https://shopbadmintononline.com/badminton-racket-axforce-80-5u-white-p-3986.html"
+      "https://shopbadmintononline.com/badminton-racket-axforce-80-5u-white-p-3986.html",
+      "Li-Ning公式中国語版カタログ2026 ラケット掲載ページ(2026badmintonffgear-5-37.pdf、ユーザー提供)"
     ]
   },
   {
@@ -603,7 +606,7 @@
     "price_note": "国内の税込表示を確認できていない目安の価格。",
     "balance_note": "台湾Li-Ning公式サイトでは打感「軟」・揮重(スイングウェイト)「軽」とのみ記載され、具体的なバランスポイント(mm)の公表値は見つからなかった。一部の海外通販サイトはヘッドヘビー傾向と説明しているが、5U専用の超軽量モデルであるため、他のAXFORCE上位モデルほど極端なヘッドヘビー感ではないと考えられる。日本正規代理店Funportでは重量77g±2gと明記されており、グリップサイズはG6。 ユーザー指摘によりLi-Ning公式印刷カタログ(2026、雷霆/AXFORCE硬さマトリクス画像)のスイングウェイト軸の位置から再推定(AxForce放射図の既知実測点18件の「縦位置→SW」回帰、相関R=0.88)し、放射図でBig Bang 7Uに次いで軽い位置にあることから、5Uのバランスポイントを294mm(推定SW約29.0)と推定して追加した(メーカー公表値ではなく、チャート位置からの推定)。",
     "variants": [
-      { "weight_class": "5U", "weight_g": 77, "weight_confidence": "measured", "grip_size": "G6", "shaft_diameter_mm": 7.0, "balance_point_mm": 294, "balance_confidence": "estimated", "balance_specific_to_class": false }
+      { "weight_class": "5U", "weight_g": 77, "weight_confidence": "measured", "grip_size": "G6", "overall_length_mm": 675, "shaft_diameter_mm": 7.0, "balance_point_mm": 294, "balance_confidence": "estimated", "balance_specific_to_class": false }
     ],
     "review_summary_ja": "AXFORCE30 EX-Lightは2025年に登場したシリーズ内でも最軽量クラス(5U)の攻撃系モデルで、軽さを生かした速いスイングスピードと取り回しの良さを重視した設計とされる。Sonic Boom Systemによりインパクト音を強調する演出が搭載され、スマッシュ時の打感・音のフィードバックが特徴として紹介されている。海外通販サイトの説明では、パワー重視というよりはスピード・コントロール・精度を重視する中級〜上級者向けで、守備からのカウンター攻撃にも向くとされる。同じ30番台の姉妹モデル「EX-STRONG」(4U)がパワー寄りの性格とされるのに対し、EX-Lightは軽さと振り抜きの速さを優先したコンセプトで住み分けられており、どちらを選ぶかは体力やプレースタイルに応じた判断が推奨されている。上位モデル(AXFORCE60/70等)に比べるとエントリー〜ミドルクラスの位置づけで、独立系メディアによる詳細なレビューはほとんど見つからなかった。スペック(Flexible・ヘッドヘビー・5U専用の超軽量クラス)と価格帯(約¥13,200という入門価格帯)を総合すると、ヨネックスでは価格差¥3,300のAstrox 11(約¥16,500)がフレックス・バランスともに一致する近い性格のラケットと言える。",
     "sources": [
@@ -611,7 +614,8 @@
       "https://prokicksports.com/en-us/products/li-ning-axforce-30-ex-light-badminton-racquet-ultra-lightweight-5g6-grip-unstrung-for-speed-control-light-pink",
       "https://shopbadmintononline.com/badminton-racket-axforce-30-5u-p-3974.html",
       "https://www.shopnings.com/li-ning-axforce-30-ex-strong-ex-light-badminton-racket/",
-      "https://www.eliteshuttler.com/products/li-ning-axforce-30-ex-light"
+      "https://www.eliteshuttler.com/products/li-ning-axforce-30-ex-light",
+      "Li-Ning公式中国語版カタログ2026 ラケット掲載ページ(2026badmintonffgear-5-37.pdf、ユーザー提供)"
     ]
   },
   {
@@ -779,22 +783,23 @@
     "release_year": null,
     "head_balance": "Even Balance",
     "flex": "Medium",
-    "shaft_material": "ULTRA高弾性カーボンファイバー、6.8mmシャフト",
+    "shaft_material": "ULTRA高弾性カーボンファイバー+高密度制振材、6.8mmシャフト",
     "frame_material": "MED高弾性カーボンファイバー",
-    "string_tension_lbs": "4U ≤30 lbs / 5U ≤29 lbs(5Uは中国のみ、日本未展開)",
+    "string_tension_lbs": "3U ≤31 lbs / 4U ≤30 lbs(3Uは日本未展開)",
     "price_jpy_approx": 27500,
     "price_tax_verified": false,
     "price_note": "国内の税込表示を確認できていない目安の価格。",
-    "balance_note": "実測または公式スペックシートでのバランスポイント(mm)は情報源から確認できなかった。中国の通販サイト・記事は素材構成や中羽在線での評価(8.9点)には言及するが、具体的な数値バランスポイントの記載がなく、複数ソースで整合する数値が得られなかったためnullとしている。Li-Ning公式中国カタログ(2026SS)の「战戟7000青玉蓝霞光紫」ページでは中国国内で4U/5Uの2クラス展開(素材はフレーム・シャフトともMED/ULTRA高弾性カーボンファイバーとシンプルな構成)であることを確認。打感特性は4U「適中・適中」でMedium区分と一致。 ベトナム小売のスペック表(型番表記なし)では295±2mmのため、中央値295mmを推定値として登録した。",
+    "balance_note": "実測または公式スペックシートでのバランスポイント(mm)は情報源から確認できなかった。中国の通販サイト・記事は素材構成や中羽在線での評価(8.9点)には言及するが、具体的な数値バランスポイントの記載がなく、複数ソースで整合する数値が得られなかったためnullとしている。Li-Ning公式中国カタログ(2026SS)の「战戟7000青玉蓝霞光紫」ページでは中国国内で3U/4Uの2クラス展開(素材はフレームがMED、シャフトがULTRA高弾性カーボン+高密度制振材)であることを確認(以前の「4U/5U」は誤り)。打感特性は4U「適中・適中」でMedium区分と一致。 ベトナム小売のスペック表(型番表記なし)では295±2mmのため、中央値295mmを推定値として登録した。",
     "variants": [
       { "weight_class": "4U", "weight_g": 82, "weight_confidence": "estimated", "grip_size": "G5", "shaft_diameter_mm": 6.8, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 295, "balance_confidence": "estimated", "balance_specific_to_class": true }
     ],
-    "review_summary_ja": "戦戟(Halbertec)7000の後継モデルで、フレームにULTRA+MED高弾性カーボン、中杆に高密度制振材を加えたULTRAカーボンを採用し、初代より打感がクリアで操作がより繊細になったとされる。中羽在線でのユーザー評価は8.9点と高く、攻守バランスの取れたコントロール型ラケットとして紹介されている。上位機種・戦戟8000の中杆技術を一部踏襲しつつ価格を抑えた「価格対性能比に優れる中位機」という位置付けで語られることが多い。素材構成は初代7000よりもシンプルにまとめられており、フレーム・シャフトともMED/ULTRA高弾性カーボンファイバーという扱いやすい組み合わせで、コストを抑えつつも戦戟シリーズらしいコントロール性能を引き継いでいるとされる。日本では4U(グリップG5)限定展開のため選択の幅は狭いが、価格とコントロール性能のバランスを重視するプレーヤーには有力な選択肢となる。ただし独自に実測された重量・バランスポイントを報告するソースは見つからなかった。スペック(Even Balance・Medium)と価格帯(約¥27,500)を総合すると、ヨネックスでは価格帯が一致するArcsaber 7 Tourが近い性格のラケットと言える。",
+    "review_summary_ja": "戦戟(Halbertec)7000の後継モデルで、公式中国語版カタログ2026ではフレームがMED高弾性カーボン、シャフトがULTRA高弾性カーボンに高密度制振材とされ、初代よりも打感がクリアで操作がより繊細になったとされる。中羽在線でのユーザー評価は8.9点と高く、攻守バランスの取れたコントロール型ラケットとして紹介されている。上位機種・戦戟8000の中杆技術を一部踏襲しつつ価格を抑えた「価格対性能比に優れる中位機」という位置付けで語られることが多い。初代7000との素材表記上の違いはシャフトの高密度制振材で、戦戟シリーズらしいコントロール性能を引き継いでいるとされる。日本では4U(グリップG5)限定展開のため選択の幅は狭いが、価格とコントロール性能のバランスを重視するプレーヤーには有力な選択肢となる。ただし独自に実測された重量・バランスポイントを報告するソースは見つからなかった。スペック(Even Balance・Medium)と価格帯(約¥27,500)を総合すると、ヨネックスでは価格帯が一致するArcsaber 7 Tourが近い性格のラケットと言える。",
     "sources": [
       "https://www.badmintoncn.com/eqm.php?a=view&eid=24658&mag_hide_progress=1",
       "https://www.dku51.com/goods-5144.html",
       "https://www.dku51.com/article-15121.html",
-      "https://votcaulongshop.vn/vot-cau-long-lining-halbertec-7000-ii-chinh-hang"
+      "https://votcaulongshop.vn/vot-cau-long-lining-halbertec-7000-ii-chinh-hang",
+      "Li-Ning公式中国語版カタログ2026 ラケット掲載ページ(2026badmintonffgear-5-37.pdf、ユーザー提供)"
     ]
   },
   {
@@ -898,7 +903,7 @@
     "flex": "Medium",
     "shaft_material": "T1100+ULTRA高弾性カーボン+高密度制振材、約6.8mmの超極細高弾性シャフト",
     "frame_material": "M46X+ULTRA高弾性カーボン、薄型のエアロフレーム構造",
-    "string_tension_lbs": "30-32 lbs (代理店表記により差あり)",
+    "string_tension_lbs": "4U ≤30 lbs",
     "price_jpy_approx": 33000,
     "balance_note": "SUNFASTおよびFUNPORTの正規販売ページでは重量・バランスポイントの数値記載がなかった。中国の通販サイト情報では4Uで約83g・バランスポイント295mm前後(ヘッドライト)とする記述が複数見られたが、いずれも販促コピーの範囲で独立した実測データではないため推定値として扱う。海外の一般レビューサイトでは292〜298mmなど微妙に異なる数値も見られ、確証は取れていない。その後、ユーザー指摘によりBladeXシリーズ全体のバランスポイントを一律-5mm調整。295mm→290mm。",
     "variants": [
@@ -908,7 +913,8 @@
     "sources": [
       "https://www.sunfast.jp/shopdetail/000000036414/",
       "https://order.funport.co.jp/view/item/000000001807",
-      "https://item.rakuten.co.jp/racket/lin-aypw051/"
+      "https://item.rakuten.co.jp/racket/lin-aypw051/",
+      "Li-Ning公式中国語版カタログ2026 ラケット掲載ページ(2026badmintonffgear-5-37.pdf、ユーザー提供)"
     ]
   },
   {

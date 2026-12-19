@@ -721,7 +721,9 @@ function openDetail(id) {
   const r = RACKETS.find(x => x.id === id);
   if (!r) return;
   const content = document.getElementById("detail-content");
-  const sources = (r.sources || []).map(u => `<li><a href="${escapeHtml(u)}" target="_blank" rel="noopener">${escapeHtml(u)}</a></li>`).join("");
+  const sources = (r.sources || []).map(u => /^https?:/.test(u)
+    ? `<li><a href="${escapeHtml(u)}" target="_blank" rel="noopener">${escapeHtml(u)}</a></li>`
+    : `<li>${escapeHtml(u)}</li>`).join("");
   content.innerHTML = `
     <h3>${escapeHtml(r.model)}</h3>
     <div class="detail-brand">${escapeHtml(r.brand)}${r.release_year ? " ・ " + escapeHtml(r.release_year) + "年" : ""}</div>
