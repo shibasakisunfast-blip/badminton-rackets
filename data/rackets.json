@@ -1391,14 +1391,15 @@
     "price_jpy_approx": 36300,
     "balance_note": "公式には「ヘッドヘビー」表記のみでmm単位のバランスポイントは非公開。海外レビューで88D Tourより「振り抜き重量(スイングウェイト)が重い」との言及があるが、実測mm値は確認できなかった。 ヨネックス公式の相対マトリクス図(Racquet Selector)における他機種との位置関係から算出した推定値であり、独自の実測データではない。",
     "variants": [
-      { "weight_class": "3U", "weight_g": 88, "weight_confidence": "estimated", "grip_size": "G4/G5/G6", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 309, "balance_confidence": "estimated", "balance_specific_to_class": false },
-      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": "G5/G6", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 309, "balance_confidence": "estimated", "balance_specific_to_class": false }
+      { "weight_class": "3U", "weight_g": 88, "weight_confidence": "estimated", "grip_size": "G4/G5/G6", "shaft_diameter_mm": 6.7, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 309, "balance_confidence": "estimated", "balance_specific_to_class": false },
+      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": "G5/G6", "shaft_diameter_mm": 6.7, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 309, "balance_confidence": "estimated", "balance_specific_to_class": false }
     ],
     "review_summary_ja": "アストロクス77プロに近い系統の打感を持ちながら、パワーを引き出すにはより強いスイングが要求される「上位互換だが要求水準の高いモデル」と評されている。シャフトの硬さがはっきり感じられ、ミスヒット時にはフレームの硬さがそのまま手に返ってくるため「シビアなラケット」との声もある。後衛でのオーバーヘッドのミスが少ない中〜上級ダブルスプレーヤー向けで、初中級者にはやや扱いづらいとされる。CFRとタングステンをフレームに組み込むことでフレーム剛性を高め、連続した強打でもフレームのねじれを抑える設計とされており、後衛から繰り返しスマッシュを打ち込むダブルスのパワープレーヤーに適したモデルである。ダブルス後衛向けコンセプトラケット「アストロクス88D」シリーズの中でも最もパワー志向の強いグレードという位置づけである。リーニンでは、AxForce 90 New(約¥30,800・Stiff・ヘッドヘビー、価格差¥5,500)が近い性格のラケットとして挙げられる。",
     "sources": [
       "https://yonexshop.jp/item/detail/1_1_3AX88D-P_1/076",
       "https://www.yonex.com/3ax88d-p",
-      "https://intobadminton.com/review/yonex-astrox-88-pro-2024-review/"
+      "https://intobadminton.com/review/yonex-astrox-88-pro-2024-review/",
+      "https://www.ckyew.com/post/gen-3-yonex-astrox-88s-pro-astrox-88d-pro-can-they-get-any-better (CK Yew第3世代実測シャフト径。ヨネックス公式公表値なし)"
     ]
   },
   {
@@ -1477,15 +1478,16 @@
     "price_jpy_approx": 36300,
     "balance_note": "ヨネックス公式サイト(yonex.co.jp)の現行ラインナップ掲載ページで素材構成を確認・更新(2026年9月確認)。ヨネックス公式はバランスポイントの具体的な数値(mm)を公開していない。レビューサイト「バドミントンと僕」の実打記事では実測値(4U5:約309mm/3U5:約310mm)が報告されているが、ヨネックス公式の相対マトリクス図(Racquet Selector)ではAstrox 77 Pro/Tourより下(よりヘッドライト側)に位置している。ユーザー指示により、図中の位置関係を優先してバランス値を297/298mmに調整(実測値309/310mmより低く設定)。",
     "variants": [
-      { "weight_class": "4U", "weight_g": 89, "weight_confidence": "measured", "grip_size": "G5", "shaft_diameter_mm": 6.7, "grip_length_mm": 210, "overall_length_mm": 670, "balance_point_mm": 297, "balance_confidence": "estimated", "balance_specific_to_class": true },
-      { "weight_class": "3U", "weight_g": 93, "weight_confidence": "measured", "grip_size": "G5", "shaft_diameter_mm": 6.7, "grip_length_mm": 210, "overall_length_mm": 670, "balance_point_mm": 298, "balance_confidence": "estimated", "balance_specific_to_class": true }
+      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": "G5/G6", "shaft_diameter_mm": 6.9, "grip_length_mm": null, "overall_length_mm": 670, "balance_point_mm": 297, "balance_confidence": "estimated", "balance_specific_to_class": true },
+      { "weight_class": "3U", "weight_g": 88, "weight_confidence": "estimated", "grip_size": "G4/G5/G6", "shaft_diameter_mm": 6.95, "grip_length_mm": null, "overall_length_mm": 670, "balance_point_mm": 298, "balance_confidence": "estimated", "balance_specific_to_class": true }
     ],
     "review_summary_ja": "アストロクス88Sプロは前衛(フロントコート)特化のダブルス向けモデルで、ヘッドヘビーながら振り抜きが軽く感じられると評価されている。グロメット数を削減した新設計フレームによりシャトルが一瞬吸い付くような球持ち感があり、速いラリーでの正確なコントロールに向いている。公式フレックスはStiffだが、レビューでは「テイクバックが小さくても威力を出せる」という声が多い。レシーブ時のフェイス作りの速さや振動吸収性も評価されており、前衛で速いタッチプレーを好む上級者に適したラケットとされる。同じ88シリーズの88D(ダブルス後衛向け)とは対照的に、88S(Skill)は前衛でのブロックやプッシュ、速いタッチプレーに特化した設計思想を持ち、2G-Namd FLEX FORCEとウルトラPEファイバーの組み合わせにより、硬めのシャフトでも瞬間的な弾き返しの鋭さを引き出せるとされる。前衛・後衛で明確にコンセプトを分けたい上級ダブルスプレーヤーのペア構成の一方として選ばれることが多い。リーニンの登録ラケットには明確に対応する機種がないが、あえて選ぶならAxForce 90 New(約¥30,800・Stiff・ヘッドヘビー)が比較対象になる。違いとして、フレックスは同じStiff、バランスは同じヘッドヘビー、価格はリーニン側が約¥5,500低い、スイングウェイトは本機4U約34.5に対しリーニン側4U約35.6(リーニン側が重め)。",
     "sources": [
       "https://www.yonex.co.jp/news/2024/983.html",
       "https://us.yonex.com/products/astrox-88s-pro",
       "https://yonexshop.jp/item/detail/1_1_3AX88S-P_1/417",
-      "https://bd-boku.com/ax88s-p/"
+      "https://www.eliteshuttler.com/products/astrox-88s-pro-3rd-gen-1 (型番3AX88S-P、4U Avg.83g G5,6 / 3U Avg.88g G4,5,6)",
+      "https://www.ckyew.com/post/gen-3-yonex-astrox-88s-pro-astrox-88d-pro-can-they-get-any-better (CK Yew第3世代実測シャフト径。ヨネックス公式公表値なし)"
     ]
   },
   {
@@ -1507,14 +1509,15 @@
     "price_jpy_approx": 30800,
     "balance_note": "価格はヨネックス公式オンラインショップ(yonexshop.jp)にて2026年10月確認(以前の¥29,700から更新)。ヨネックス公式サイト(yonex.co.jp)の現行ラインナップ掲載ページで素材構成を確認・更新(2026年9月確認)。ヨネックス公式・独立レビューサイトともにバランスポイントのmm数値は確認できず、「プロよりイーブン寄り」という定性的な相対評価のみが得られた。 ヨネックス公式の相対マトリクス図(Racquet Selector)における他機種との位置関係から算出した推定値であり、独自の実測データではない。",
     "variants": [
-      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": "G5", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 670, "balance_point_mm": 296, "balance_confidence": "estimated", "balance_specific_to_class": false },
-      { "weight_class": "3U", "weight_g": 88, "weight_confidence": "estimated", "grip_size": "G5", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 670, "balance_point_mm": 296, "balance_confidence": "estimated", "balance_specific_to_class": false }
+      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": "G5/G6", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 670, "balance_point_mm": 296, "balance_confidence": "estimated", "balance_specific_to_class": false },
+      { "weight_class": "3U", "weight_g": 88, "weight_confidence": "estimated", "grip_size": "G4/G5/G6", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 670, "balance_point_mm": 296, "balance_confidence": "estimated", "balance_specific_to_class": false }
     ],
     "review_summary_ja": "アストロクス88Sツアーはプロモデルと同コンセプトながら台湾製で、価格を抑えつつ広めのスイートスポットとコントロール性を狙ったモデルである。実打レビューでは、プロよりバランスがややイーブン寄りで、シャフトの入りもマイルドと評されており、初中級者でも扱いやすいとされる。中上級者のダブルス前衛用として、プロへのステップアップまたはコストを抑えた選択肢として位置づけられる。フレーム素材がPROのCFRからCSRに変更され、シャフトも2G-Namd FLEX FORCEをウルトラPEファイバーなしで採用するなど、PROより一段落ち着いた仕様となっているが、グロメット数を削減した前衛向けフレーム形状はPROと共通しており、球持ちの良さというシリーズの核となる特性は引き継がれている。リーニンの登録ラケットには明確に対応する機種がないが、あえて選ぶならAxForce 90 New(約¥30,800・Stiff・ヘッドヘビー)が比較対象になる。違いとして、フレックスは同じStiff、バランスは同じヘッドヘビー、価格は同じ、スイングウェイトは本機4U約31.9に対しリーニン側4U約35.6(リーニン側が重め)。",
     "sources": [
       "https://www.yonex.co.jp/news/2024/983.html",
       "https://us.yonex.com/products/astrox-88s-tour",
-      "https://yonexshop.jp/item/detail/1_1_3AX88S-T_1/"
+      "https://yonexshop.jp/item/detail/1_1_3AX88S-T_1/",
+      "https://fliphtml5.com/wfcmb/kyrs/YY-SR_2025_Badminton_Catalogue (2025 Yonexカタログ複製、88S Tour 4U G5,6 / 3U G4,5,6)"
     ]
   },
   {
@@ -1536,13 +1539,14 @@
     "price_jpy_approx": 20900,
     "balance_note": "ヨネックス公式サイト(yonex.co.jp)の現行ラインナップ掲載ページで素材構成を確認し訂正(2026年9月確認)。従来のデータではPro/Tourグレードの素材(CFR、Ultra PE Fiber、2G-Namd FLEX FORCE)が誤って混在して記載されていたが、Gameグレードの正式な公式素材は「高弾性カーボン+CSR+タングステン」(フレーム)・「高弾性カーボン+2G-NANOMESH NEO」(シャフト)であることを確認した。バランスポイントの公式数値は非公開で、シャフト径(7.1mm、実測レビューより)以外の実測データは確認できなかった。ヘッドヘビーという定性評価のみ確認済み。 ヨネックス公式の相対マトリクス図(Racquet Selector)における他機種との位置関係から算出した推定値であり、独自の実測データではない。",
     "variants": [
-      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": "G5", "shaft_diameter_mm": 7.1, "grip_length_mm": null, "overall_length_mm": 670, "balance_point_mm": 294, "balance_confidence": "estimated", "balance_specific_to_class": false }
+      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": "G5/G6", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 670, "balance_point_mm": 294, "balance_confidence": "estimated", "balance_specific_to_class": false }
     ],
     "review_summary_ja": "アストロクス88Sゲームは中級者向けのエントリーグレードで、プロ・ツアーと同じコンセプト設計ながら価格を抑えたモデルである。公式フレックスはMediumとされるが、実測レビューではシャフト径7.1mmとやや硬めの数値が報告されており、強打時のブレの少なさが評価される一方、インパクト後の振動がやや大きいという指摘もある。ヘッドヘビーでダブルスの前衛でのスピード展開に対応しやすく、価格重視で導入しやすいモデルとして紹介されている。シャフトに2G-NANOMESH NEOを採用することでPRO/TOURよりもしなやかな打球感に仕上げられており、スイングスピードがまだ十分でない中級者でもシャトルを押し込みやすい設計とされる。88Sシリーズの入門機として、将来的な上位モデルへのステップアップ前の一本として選ばれることも多い。リーニンの登録ラケットには明確に対応する機種がないが、あえて選ぶならAxForce 70(約¥27,500・Medium・ヘッドヘビー)が比較対象になる。違いとして、フレックスは同じMedium、バランスは同じヘッドヘビー、価格はリーニン側が約¥6,600高い、スイングウェイトは本機4U約31.2に対しリーニン側4U約35.5(リーニン側が重め)。",
     "sources": [
       "https://www.yonex.co.jp/news/2024/983.html",
       "https://us.yonex.com/products/astrox-88s-game",
-      "https://yonexshop.jp/item/detail/1_1_3AX88S-G_1/"
+      "https://yonexshop.jp/item/detail/1_1_3AX88S-G_1/",
+      "https://www.eliteshuttler.com/products/astrox-88s-game-3rd-gen (型番3AX88S-G、4U Avg.83g G5,6)"
     ]
   },
   {
