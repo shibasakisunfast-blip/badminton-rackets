@@ -1574,7 +1574,7 @@
     "price_jpy_approx": 28600,
     "balance_note": "公式・レビューサイトともにバランスポイントの具体的mm値は見つからず、「ヘッドヘビー」という定性評価のみ確認できた。 ヨネックス公式の相対マトリクス図(Racquet Selector)における他機種との位置関係から算出した推定値であり、独自の実測データではない。",
     "variants": [
-      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": "G5", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 308, "balance_confidence": "estimated", "balance_specific_to_class": false },
+      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": "G5", "shaft_diameter_mm": 7.0, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 308, "balance_confidence": "estimated", "balance_specific_to_class": false },
       { "weight_class": "3U", "weight_g": 88, "weight_confidence": "estimated", "grip_size": "G5", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 308, "balance_confidence": "estimated", "balance_specific_to_class": false }
     ],
     "review_summary_ja": "アストロクス88Dプロは後衛(バックコート)向けのヘッドヘビーモデルで、シャフトがやや硬めに設定され、スマッシュの伸びと切れ味が向上したと評価されている。グリップエンド・フレームトップ・ジョイント部の重量配分見直しにより、ヘッドヘビーでありながらラケットの戻りが速く連続攻撃がしやすいとされる。日本製で、シングルス・ダブルス両方の後衛での強打を得意とする上級者向けモデルという評価が複数のレビューで一致している。2021年発売の第2世代として、初代(2018年)のコンセプトを継承しつつVOLUME CUT RESINを採用した新フレーム設計により振動減衰性を高めたとされ、連続スマッシュを打ち込んでも疲労が蓄積しにくい点が評価されている。現在は生産終了しているが、2024年発売の第3世代(3AX88D-P)の前身モデルとして比較対象に挙がることが多い。リーニンの登録ラケットには明確に対応する機種がないが、あえて選ぶならAxForce 90 New(約¥30,800・Stiff・ヘッドヘビー)が比較対象になる。違いとして、フレックスは同じStiff、バランスは同じヘッドヘビー、価格はリーニン側が約¥2,200高い、スイングウェイトは本機4U約35.9に対しリーニン側4U約35.6(ほぼ同程度)。",
@@ -1582,7 +1582,8 @@
       "https://www.yonex.co.jp/badminton/news/2021/03/2101071700.html",
       "https://kakaku.com/item/S0000951535/",
       "https://machida-badminton.com/astrox88sd-game-pro/",
-      "https://fliphtml5.com/tocjo/qrpj/2022_Yonex_Badminton_Catalogue_View_SR/ (2022 Yonexカタログ複製) (全長10mm longer表記)"
+      "https://fliphtml5.com/tocjo/qrpj/2022_Yonex_Badminton_Catalogue_View_SR/ (2022 Yonexカタログ複製) (全長10mm longer表記)",
+      "https://www.ckyew.com/post/yonex-astrox-88s-vs-yonex-astrox-88d (CK Yewシャフト径（第2世代4UG5サンプル、「約7mm」の概数表記であり正確な実測値ではない）。ヨネックス公式公表値なし)"
     ]
   },
   {
@@ -2238,7 +2239,7 @@
     "price_jpy_approx": 36300,
     "balance_note": "価格はヨネックス公式オンラインショップ(yonexshop.jp)にて2026年10月確認(以前の¥30,800から更新)。公式・小売サイトともにバランスポイントの実測mm値は非公開で、「ヘッドライト」という定性的表現に留まる。海外レビューでは「1000 Proよりヘッド側の効きは弱い」との相対評価があるのみ。 ヨネックス公式の相対マトリクス図(Racquet Selector)における他機種との位置関係から算出した推定値であり、独自の実測データではない。",
     "variants": [
-      { "weight_class": "3U", "weight_g": 88, "weight_confidence": "measured", "grip_size": "G4/G5/G6", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 289, "balance_confidence": "estimated", "balance_specific_to_class": false },
+      { "weight_class": "3U", "weight_g": 88, "weight_confidence": "measured", "grip_size": "G4/G5/G6", "shaft_diameter_mm": 6.95, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 289, "balance_confidence": "estimated", "balance_specific_to_class": false },
       { "weight_class": "4U", "weight_g": 83, "weight_confidence": "measured", "grip_size": "G5/G6", "shaft_diameter_mm": 6.9, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 289, "balance_confidence": "estimated", "balance_specific_to_class": false }
     ],
     "review_summary_ja": "ヘッドライト気味のバランスと硬めのシャフトを組み合わせ、鋭いドライブとプッシュを得意とする攻撃志向モデルである。新採用の22×22ストリングパターン(クロス1本追加)とフレーム下部の銅箔採用により剛性を高め、弾き性能とドライブスピードを向上させている。海外レビューでは「1000 Proよりヘッド側の効きは弱いが、その分手元のスピードを出しやすい」と評され、前衛でのプレーに適するとの声がある。SUPER HMGとULTRA PE FIBERをシャフトに組み込むことで、硬めの打球感でありながら瞬間的な弾き返しの鋭さを両立させているとされ、速いタッチでの連続攻撃を得意とするダブルスプレーヤーに向いている。銅(Copper)をフレーム下部に採用する珍しい素材構成も特徴で、重量配分の微調整とフレーム剛性の向上を両立させているとみられる。リーニンでは、BladeX 900 New(約¥30,800・Stiff・ヘッドライト、価格差¥5,500)・BladeX 900 Moon Max(約¥30,800・Stiff・ヘッドライト、価格差¥5,500)・BladeX 800 Speed(約¥29,700・Stiff・ヘッドライト、価格差¥6,600)・BladeX 700(約¥26,400・Stiff・ヘッドライト、価格差¥9,900)が近い性格のラケットとして挙げられる。",
@@ -2246,7 +2247,8 @@
       "https://www.yonex.co.jp/badminton/news/2023/10/2310161300.html",
       "https://badminton-navi.net/racket/detail/643",
       "https://badminton-coach.co.uk/17240/yonex-nanoflare-800-pro-badminton-racket-review/",
-      "https://www.ckyew.com/post/yonex-nanoflare-nextage-badminton-racket-review (CK Yew実測シャフト径（4Uサンプル）。ヨネックス公式公表値なし)"
+      "https://www.ckyew.com/post/yonex-nanoflare-nextage-badminton-racket-review (CK Yew実測シャフト径（4Uサンプル）。ヨネックス公式公表値なし)",
+      "https://intobadminton.com/review/yonex-nanoflare-800-pro-tour-review/ (IntoBadminton実測シャフト径（3Uサンプル、塗装込み約6.95mm）。ヨネックス公式公表値なし)"
     ]
   },
   {
