@@ -1217,7 +1217,7 @@
     "price_jpy_approx": 33000,
     "balance_note": "ヨネックス公式・レビューサイトいずれも実測バランスポイント(mm)の具体的数値は掲載されておらず、「ヘッドヘビー」という定性的な位置づけのみ複数ソースで一致している。 ヨネックス公式の相対マトリクス図(Racquet Selector)における他機種との位置関係から算出した推定値であり、独自の実測データではない。",
     "variants": [
-      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": "G5/G6", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 312, "balance_confidence": "estimated", "balance_specific_to_class": false },
+      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": "G5/G6", "shaft_diameter_mm": 6.7, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 312, "balance_confidence": "estimated", "balance_specific_to_class": false },
       { "weight_class": "3U", "weight_g": 88, "weight_confidence": "estimated", "grip_size": "G4/G5/G6", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 312, "balance_confidence": "estimated", "balance_specific_to_class": false }
     ],
     "review_summary_ja": "アストロクス100ツアーは、フラッグシップのアストロクス100ZZと同コンセプトで設計された上級者向けモデルで、エクストラスティッフのシャフトとヘッドヘビーバランスにより連続スマッシュを得意とする。実打レビューでは、100ZZほどの最大出力はないもののシャフトはやや振りやすく、ラリーでのコントロール性能に優れるとの評価が見られた。面が比較的小さく振り抜きやすいため、ラリー展開を強みとするプレースタイルに向くという口コミもある。ナノメッシュネオをフレーム・シャフト双方に採用することで、100ZZに迫るパワー特性を比較的抑えたコストで実現しているとされ、台湾製という生産背景もあって日本製の100ZZよりも入手しやすい価格帯に位置づけられている。上級者〜中上級者向けで、初心者には硬めのシャフトが扱いにくいとされる。リーニンでは、AxForce 100(約¥33,000・Extra Stiff・ヘッドヘビー、同価格)・AxForce 100 II(約¥33,000・Extra Stiff・ヘッドヘビー、同価格)・AxForce 90 Dragon Max(約¥30,800・Extra Stiff・ヘッドヘビー、価格差¥2,200)が近い性格のラケットとして挙げられる。",
@@ -1226,7 +1226,8 @@
       "https://yonexshop.jp/item/detail/1_1_AX100T_1",
       "https://badminton-navi.net/racket/detail/652",
       "https://itomurablog.com/astrox-100-tour-review/",
-      "https://www.nydhi.com/products/astrox-100-tour-yonex-badminton-racket"
+      "https://www.nydhi.com/products/astrox-100-tour-yonex-badminton-racket",
+      "https://www.ckyew.com/post/yonex-astrox-100zz-vs-astrox-100-tour-vs-astrox-100-game-badminton-rackets-review-comparison (CK Yew実測シャフト径（4U）。ヨネックス公式公表値なし)"
     ]
   },
   {
@@ -1247,7 +1248,7 @@
     "price_jpy_approx": 24200,
     "balance_note": "ヨネックス公式・レビューサイトいずれも実測バランスポイント(mm)の具体的数値は掲載されておらず、「ヘッドヘビー」という定性的な位置づけのみ複数ソースで一致している。 ヨネックス公式の相対マトリクス図(Racquet Selector)における他機種との位置関係から算出した推定値であり、独自の実測データではない。",
     "variants": [
-      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": "G5/G6", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 306, "balance_confidence": "estimated", "balance_specific_to_class": false },
+      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": "G5/G6", "shaft_diameter_mm": 7.2, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 306, "balance_confidence": "estimated", "balance_specific_to_class": false },
       { "weight_class": "3U", "weight_g": 88, "weight_confidence": "estimated", "grip_size": "G4/G5/G6", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 306, "balance_confidence": "estimated", "balance_specific_to_class": false }
     ],
     "review_summary_ja": "アストロクス100ゲームは、100ZZ/100ツアーと共通のコンセプトを持ちながら、ミディアムフレックスのシャフトで扱いやすさを高めた中級者向けモデルである。柔らかい打球感と球持ちの良さが特徴とされ、レシーブなど守備的な場面でも扱いやすいという評価がある。ヘッドヘビーバランスにより攻撃時のパワーも一定確保しつつ、100ZZ系より穏やかな出力特性で中級者にも扱いやすいとされる。同じフレーム形状・素材構成を上位モデルと共有しながらシャフトの硬さだけを変えるという設計により、将来的に100ZZや100ツアーへステップアップした際にも振り心地の違和感が少ないという利点も指摘されている。ダブルスの前衛や、シングルスでパワー面に不安がある中級プレーヤー向けとして紹介されることが多い。リーニンの登録ラケットには明確に対応する機種がないが、あえて選ぶならAxForce 70(約¥27,500・Medium・ヘッドヘビー)が比較対象になる。違いとして、フレックスは同じMedium、バランスは同じヘッドヘビー、価格はリーニン側が約¥3,300高い、スイングウェイトは本機4U約35.2に対しリーニン側4U約35.5(ほぼ同程度)。",
@@ -1255,7 +1256,8 @@
       "https://us.yonex.com/products/astrox-100-game",
       "https://yonexshop.jp/item/detail/1_1_AX100G_1",
       "https://badminton-navi.net/racket/detail/653",
-      "https://www.nydhi.com/products/astrox-100-game-yonex-badminton-racket"
+      "https://www.nydhi.com/products/astrox-100-game-yonex-badminton-racket",
+      "https://www.ckyew.com/post/yonex-astrox-100zz-vs-astrox-100-tour-vs-astrox-100-game-badminton-rackets-review-comparison (CK Yew実測シャフト径（4U）。ヨネックス公式公表値なし)"
     ]
   },
   {
@@ -2155,13 +2157,14 @@
     "price_jpy_approx": 28600,
     "balance_note": "ヨネックス公式オンラインショップ(yonexshop.jp)のSPEC欄には素材構成・推奨張力・原産地(台湾)の記載はあるが、撃球感やフレックスの数値区分、バランスポイント(mm)・重量(g)の実測値は公開されていない。Flexは、上位モデルArcsaber 7 Pro(ARC7-P、Medium)と素材構成がほぼ同一(ウルトラPEファイバーの有無とジョイントの「新」表記のみが差分)であることから、暫定的に同じ「Medium」と推定した。バランスポイントもARC7-Pの推定値(291mm)を暫定的に流用しており、いずれも確定値ではない。重量はヨネックス4Uクラスの標準的な目安値(約83g)を暫定採用。発売から日が浅く、実測データが得られ次第更新が必要。",
     "variants": [
-      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": "G5/G6", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 291, "balance_confidence": "estimated", "balance_specific_to_class": false }
+      { "weight_class": "4U", "weight_g": 83, "weight_confidence": "estimated", "grip_size": "G5/G6", "shaft_diameter_mm": 7.0, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 291, "balance_confidence": "estimated", "balance_specific_to_class": false }
     ],
     "review_summary_ja": "アークセイバー7ツアーは2026年3月発売のイーブンバランス・コントロール系モデルで、日本製の上位機「Arcsaber 7 Pro」と同じPOCKETING BOOSTER技術を採用しつつ、台湾製・素材をやや簡略化した普及版として位置づけられる。発売から日が浅く独立レビューはまだ乏しいが、公式情報からはPocketing Boosterによるシャトルの「くわえ込み」感を活かしたコントロール性能を、Proより手頃な価格で提供するモデルと見られる。Proからウルトラ PEファイバーを省きつつ基本のフレーム構造は共有しているとみられ、Proの打球感に近いコントロール性能をより手に取りやすい価格帯で体験したいプレーヤーの選択肢として位置づけられる。発売間もないモデルのため、実際の重量・バランスポイントなど詳細なスペックは今後のレビューの蓄積を待つ必要がある。リーニンでは、Halbertec 8000(約¥29,700・Medium・イーブンバランス、価格差¥1,100)・Halbertec 7000(約¥27,500・Medium・イーブンバランス、価格差¥1,100)・Halbertec 7000 II(約¥27,500・Medium・イーブンバランス、価格差¥1,100)が近い性格のラケットとして挙げられる。",
     "sources": [
       "https://yonexshop.jp/item/detail/1_1_ARC7-T_1/",
       "https://www.yonex.co.jp/badminton/products/?category_m=RACQUETS",
-      "https://www.tgsports.co.nz/products/adidas-yonex-arc-saber-7-tour-badminton-racket-gray-yellow/"
+      "https://www.tgsports.co.nz/products/adidas-yonex-arc-saber-7-tour-badminton-racket-gray-yellow/",
+      "https://www.ckyew.com/post/yonex-arcsaber-7-pro-arcsaber-7-tour-and-arcsaber-7-play-review-comparison (CK Yew実測シャフト径（4U）。ヨネックス公式公表値なし)"
     ]
   },
   {
