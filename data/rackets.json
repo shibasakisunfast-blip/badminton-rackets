@@ -2301,8 +2301,8 @@
     "balance_note": "価格はヨネックス公式オンラインショップ(yonexshop.jp)にて2026年10月確認(以前の¥31,900から更新)。バランスポイントの実測値はタツミスポーツのプレシジョンスキャン計測データに基づく。同一ウェイトクラス内でも個体差が見られ(4U・G5とG6で289〜293mm)、カタログ値ではなく実機計測値のため参考程度に留めるべき。",
     "variants": [
       { "weight_class": "5U", "weight_g": 79.2, "weight_confidence": "measured", "grip_size": "G5", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 299, "balance_confidence": "measured", "balance_specific_to_class": true },
-      { "weight_class": "4U(G5)", "weight_g": 83.5, "weight_confidence": "measured", "grip_size": "G5", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 293, "balance_confidence": "measured", "balance_specific_to_class": true },
-      { "weight_class": "4U(G6)", "weight_g": 83.6, "weight_confidence": "measured", "grip_size": "G6", "shaft_diameter_mm": null, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 289, "balance_confidence": "measured", "balance_specific_to_class": true }
+      { "weight_class": "4U(G5)", "weight_g": 83.5, "weight_confidence": "measured", "grip_size": "G5", "shaft_diameter_mm": 6.9, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 293, "balance_confidence": "measured", "balance_specific_to_class": true },
+      { "weight_class": "4U(G6)", "weight_g": 83.6, "weight_confidence": "measured", "grip_size": "G6", "shaft_diameter_mm": 6.9, "grip_length_mm": null, "overall_length_mm": 675, "balance_point_mm": 289, "balance_confidence": "measured", "balance_specific_to_class": true }
     ],
     "review_summary_ja": "ナノフレア700プロはヘッドライトでありながら中間的な硬さのシャフトを持ち、スイング時の取り回しが軽く、速いラリー展開に強いラケットである。レシーブやドライブでの安定感が高く評価されており、シャトルの飛び出しが安定してミスヒットが少ないという声が多い。一方でスマッシュやクリアでの攻撃力は800Proや1000シリーズに比べるとやや控えめで、シングルスの後衛プレーではやや物足りないと感じる場合がある。総じてダブルスや守備・前衛での操作性を重視するプレイヤーに向いている。SUPER HMGとウルトラPEファイバーを組み合わせたスーパースリムシャフトにより、細さを活かした鋭い振り抜きと、ある程度の安定した反発性能を両立させているとされる。SERVO FILTERという新技術がフレームに組み込まれており、インパクト時の微振動を抑えて安定したショットを打ちやすくしているとみられる。リーニンでは、BladeX 880 Shida(約¥33,000・Medium・ヘッドライト、価格差¥1,100)が近い性格のラケットとして挙げられる。",
     "sources": [
@@ -2310,7 +2310,8 @@
       "https://www.yonex.co.jp/news/2024/1950.html",
       "https://www.tatumisp.co.jp/?pid=182536636",
       "https://badminton-navi.net/racket/detail/675",
-      "https://yumo.ca/collections/weight_4u-80-84g/products/yonex-nanoflare-700-pro-unstrung-badminton-racket-midnight-purple"
+      "https://yumo.ca/collections/weight_4u-80-84g/products/yonex-nanoflare-700-pro-unstrung-badminton-racket-midnight-purple",
+      "https://www.ckyew.com/post/yonex-nanoflare-700-pro-badminton-racket-review (CK Yew実測シャフト径。ヨネックス公式公表値なし。計測サンプルの重量区分明記なしのため4Uのみ登録)"
     ]
   },
   {
